@@ -335,5 +335,6 @@
   "San Francisco (SoMa)-Bidirectional A*",
   "New York (SoHo)-Bidirectional Dijkstra",
   "San Francisco (Mission District)-DFS",
-  "New York (SoHo)-Greedy Best-First"
+  "New York (SoHo)-Greedy Best-First",
+  "Singapore (Downtown Core)-Bidirectional Dijkstra"
 ]
