@@ -1,20 +1,20 @@
 {
-  "title": "DFS on San Francisco: Real Streets Explored ⚡",
-  "description": "Watch Depth-First Search (DFS) dive down one street-path at a time, backtracking when it hits dead ends. This DFS visualization shows how graph traversal order changes your route—even on a real city-style street graph.",
-  "ig_caption": "Depth First Search (DFS) Traversal on Real Street Maps: what happens when DFS explores city intersections ⚡\n\nLet’s visualize DFS on a street-graph from San Francisco (Mission). DFS uses a stack-like call flow: it goes deep along one branch (an unvisited neighbor) until it can’t, then backtracks to the last intersection where another option existed.\n\nDeep technical breakdown (fast + real):\n• Model streets/intersections as a graph (nodes = intersections, edges = walkable connections)\n• DFS (like in leetcode graph theory) keeps a visited set to prevent cycles\n• The traversal order is heavily influenced by neighbor ordering—so “which street it chooses next” changes the exploration pattern\n\nTakeaway: DFS doesn’t guarantee the shortest route; it’s about deep exploration + backtracking. Perfect for tasks like path existence, component discovery, and puzzle-style search.\n\nDebate question: In this map, would BFS find a shorter path sooner, or is DFS “more interesting” for exploring hidden streets? 👀\n\nTry it with your own maps & settings:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/",
-  "fb_caption": "Depth First Search (DFS) is a classic graph traversal: it dives deep, then backtracks when it hits dead ends. In this reel, DFS explores a real city-style street graph intersection-by-intersection—great for understanding graph search mechanics and DFS algorithm explained concepts.\n\nLearn more / run visualizations:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/",
-  "yt_description": "Depth First Search (DFS) Traversal on Real Street Maps ⚡ (San Francisco Mission)\nWhat happens when DFS explores real city street intersections? In this Short, we visualize depth first search visualised as DFS walks node-by-node, goes deep, then backtracks using a stack + visited set (graph traversal).\n\nYou’ll see: how neighbor ordering changes the DFS exploration path, why DFS doesn’t guarantee the shortest path, and how the same ideas map directly to leetcode graph theory.\n\nOfficial links:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #DFS #GraphTraversal #LeetCode #kreggscode",
-  "threads_caption": "DFS on real street maps is pure “go deep then backtrack.” Watch how traversal order changes with neighbor sorting—and why DFS isn’t shortest-path. Try it here: https://kreggscode.com",
-  "algo": "DFS",
-  "palette": "Joker",
-  "city": "San Francisco (Mission District)",
-  "lat": 37.7599,
-  "lng": -122.4148,
+  "title": "Greedy Best-First on New York (SoHo) ⚡",
+  "description": "Visualizing Greedy Best-First pathfinding on New York (SoHo)",
+  "ig_caption": "Greedy Best-First Search vs A*: Pathfinding Comparison — why it rushes toward the goal ⚡\n\nOn the Barcelona (Eixample) map, Greedy Best-First picks the next node with the lowest h(n) = estimated distance to the target. It does NOT balance cost-so-far (g) the way A* does—so it can sprint into a promising corridor… and still get trapped by obstacles.\n\nTechnical breakdown (what you’re seeing):\n• Priority = smallest heuristic (h), ignoring accumulated path length (g)\n• Looks “smart” early because it always chooses the most goal-directed frontier\n• Fails when the heuristic misleads: locally optimal guesses ≠ globally optimal path\n\nTakeaway: Greedy Best-First is fast and goal-focused, but its path quality depends heavily on heuristic accuracy.\n\nDebate question: Would you rather have the fastest route found (Greedy) or the best guaranteed route (A*)—even if it explores more?\n\nExplore the interactive builds: https://kreggscode.com and test it here: https://kreggscode.com/apps/\nTagging @kreggscode for more algorithm visuals.",
+  "fb_caption": "Greedy Best-First is a graph search that always expands the node that *looks* closest to the goal using a heuristic h(n). In this Barcelona (Eixample) visualization, it rushes fast—until the heuristic points it into a trap.\n\nWant to run/compare algorithms yourself? https://kreggscode.com | https://kreggscode.com/apps/ (more @kreggscode)",
+  "yt_description": "Greedy Best-First Search vs A*: Pathfinding Comparison (Barcelona Eixample) — why Greedy rushes to the destination ⚡\n\nIn this Short video, we visualize heuristic pathfinding with Greedy Best-First (priority by h(n) only) and highlight when greedy best first search fails compared to A* (which also considers g-cost). Learn artificial intelligence algorithms for navigation, grids, and routing.\n\nTry the interactive app: https://kreggscode.com/apps/\nMore lessons: https://kreggscode.com\nFollow on IG: https://www.instagram.com/kreggscode/\n\n#Shorts #pathfinding #greedybestfirst #astar #artificialintelligence #kreggscode",
+  "threads_caption": "Greedy Best-First Search feels magical—until the heuristic lies. It rushes by h(n) only, so it can miss the best path (or get stuck near dead-ends). Try it: https://kreggscode.com #kreggscode",
+  "algo": "Greedy Best-First",
+  "palette": "Hotrod",
+  "city": "New York (SoHo)",
+  "lat": 40.7233,
+  "lng": -73.9988,
   "hashtags": [
     "#kreggscode",
-    "#dfs",
-    "#graphtraversal",
-    "#shorts",
-    "#leetcodegraphtheory"
+    "#greedybestfirst",
+    "#pathfinding",
+    "#heuristicpathfinding",
+    "#astar"
   ]
 }
