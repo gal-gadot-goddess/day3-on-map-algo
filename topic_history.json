@@ -337,5 +337,6 @@
   "San Francisco (Mission District)-DFS",
   "New York (SoHo)-Greedy Best-First",
   "Singapore (Downtown Core)-Bidirectional Dijkstra",
-  "Chicago (Loop)-Bidirectional BFS"
+  "Chicago (Loop)-Bidirectional BFS",
+  "New York City (Manhattan)-Bidirectional A*"
 ]
