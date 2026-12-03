@@ -1,20 +1,20 @@
 {
-  "title": "Greedy Best-First on New York (SoHo) ⚡",
-  "description": "Visualizing Greedy Best-First pathfinding on New York (SoHo)",
-  "ig_caption": "Why Greedy Best-First Search rushes towards destinations and when it fails ⚡\n\nEver wondered how GPS apps, technology, and artificial intelligence calculate fastest routes across city streets? Here is Greedy Best-First pathfinding in action on real-world roads in Paris (Marais).\n\n• Intersections represent graph nodes, streets represent weighted edges\n• Watch the search frontier explore the road network until the optimal path is reached\n• Critical for GPS routing, autonomous vehicles, and high-performance system design\n\n💬 Which city or algorithm should we map next? Drop your perspective below! 👇\n\n🔗 Interactive algorithm simulations & engineering guides: https://kreggscode.com\n📱 Discover our iOS & AI apps on App Store: https://kreggscode.com/apps/\nFollow @kreggscode | AI & System Architecture Studio",
-  "fb_caption": "Deep-Dive Graph Theory: Greedy Best-First Search vs A*: Pathfinding Comparison in Paris (Marais).\n\nNavigating complex urban road networks requires sophisticated graph algorithms. Here is a step-by-step visual exploration of Greedy Best-First operating on genuine OpenStreetMap coordinates.\n\nExplore interactive developer tools & apps at https://kreggscode.com and https://kreggscode.com/apps/",
-  "yt_description": "Why Greedy Best-First Search rushes towards destinations and when it fails ⚡\n\nVisualizing Greedy Best-First pathfinding on the real street grid of Paris (Marais).\n\nDiscover how graph theory, priority queues, and heuristic path search algorithms power modern GPS routing, AI navigation, and autonomous systems under the hood.\n\n🔗 KreggsCode Ecosystem & Verified Resources:\n🌐 Platform & Guides: https://kreggscode.com\n📱 iOS & AI Apps: https://kreggscode.com/apps/\n📸 Follow on Instagram: https://www.instagram.com/kreggscode/\n🐦 Follow on X: https://x.com/kreggscode\n\n#Shorts #kreggscode #algorithms #coding #technology #artificialintelligence #pathfinding",
-  "threads_caption": "Greedy Best-First visualized on real streets of Paris (Marais). Explore interactive simulations at https://kreggscode.com | Follow @kreggscode",
-  "algo": "Greedy Best-First",
-  "palette": "Magma",
-  "city": "New York (SoHo)",
-  "lat": 40.7233,
-  "lng": -73.9988,
+  "title": "Bidirectional BFS in Chicago: Meeting in the Middle ⚡",
+  "description": "Two BFS waves start at the start and goal and stop the moment they meet—cutting the explored map dramatically. Watch how the “meeting in the middle” trick shrinks the search space and speeds up routing on a real grid.",
+  "ig_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — how launching two simultaneous searches doubles graph traversal speed ⚡\n\nIn this Chicago (Loop) map, classic BFS floods outward from the start until it hits the goal. Bidirectional BFS instead runs BFS from BOTH ends: forward from source, backward from target—level by level—until the frontiers intersect.\n\nKey mechanics (what to code):\n• Maintain two queues: q_fwd and q_bwd\n• Maintain two visited maps: parent_fwd + parent_bwd\n• Expand one frontier at a time (or alternate by levels)\n• When a node appears in both visited sets → you’ve found the meeting point\n• Reconstruct the path by stitching parents from start → meet and meet → goal\n\nWhy it’s faster:\n• Search depth is effectively split: d becomes d/2 on each side\n• Roughly turns O(b^d) into ~O(b^(d/2) + b^(d/2)) under typical assumptions\n• Less exploration = faster runtime + fewer node expansions\n\nTakeaway: If your graph is unweighted and you need the shortest path, bidirectional search is one of the cleanest graph optimizations.\n\nBe honest—would you use Bidirectional BFS in an interview the moment you see an unweighted shortest-path problem? 🤔\n\nLearn more at https://kreggscode.com and try app experiments at https://kreggscode.com/apps/ and follow @kreggscode.",
+  "fb_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡\n\nInstead of exploring from just the start (classic BFS), we run two simultaneous BFS searches—one from the start and one from the goal. The moment the two frontiers meet, we reconstruct the shortest path with far fewer node expansions.\n\nFor code + interactive learning, visit https://kreggscode.com and try tools at https://kreggscode.com/apps/ (follow @kreggscode).",
+  "yt_description": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡ (Chicago Loop visualization)\n\nIn this Short, we run Bidirectional BFS on a real grid-style city map: one BFS from the start and one BFS from the goal. When the two frontiers meet, we stitch parents to reconstruct the shortest path—often cutting the explored search space dramatically.\n\nSearch-optimized keywords: bidirectional bfs explained, meeting in the middle, graph optimization, coding interview prep, shortest path in an unweighted graph.\n\nTry it / learn more:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalBFS #GraphAlgorithms #CodingInterview #DataStructures #kreggscode",
+  "threads_caption": "Bidirectional BFS is the “meet in the middle” shortest-path hack: two BFS waves start from start+goal, and once they intersect, you stitch the path. Less exploring, faster answers. Try it: https://kreggscode.com",
+  "algo": "Bidirectional BFS",
+  "palette": "Hotrod",
+  "city": "Chicago (Loop)",
+  "lat": 41.8781,
+  "lng": -87.6298,
   "hashtags": [
     "#kreggscode",
-    "#greedybestfirst",
-    "#algorithms",
-    "#coding",
-    "#artificialintelligence"
+    "#bidirectionalbfs",
+    "#graphalgorithms",
+    "#meetinthemiddle",
+    "#codinginterviewprep"
   ]
 }
