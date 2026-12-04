@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional BFS in Chicago: Meeting in the Middle ⚡",
-  "description": "Two BFS waves start at the start and goal and stop the moment they meet—cutting the explored map dramatically. Watch how the “meeting in the middle” trick shrinks the search space and speeds up routing on a real grid.",
-  "ig_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — how launching two simultaneous searches doubles graph traversal speed ⚡\n\nIn this Chicago (Loop) map, classic BFS floods outward from the start until it hits the goal. Bidirectional BFS instead runs BFS from BOTH ends: forward from source, backward from target—level by level—until the frontiers intersect.\n\nKey mechanics (what to code):\n• Maintain two queues: q_fwd and q_bwd\n• Maintain two visited maps: parent_fwd + parent_bwd\n• Expand one frontier at a time (or alternate by levels)\n• When a node appears in both visited sets → you’ve found the meeting point\n• Reconstruct the path by stitching parents from start → meet and meet → goal\n\nWhy it’s faster:\n• Search depth is effectively split: d becomes d/2 on each side\n• Roughly turns O(b^d) into ~O(b^(d/2) + b^(d/2)) under typical assumptions\n• Less exploration = faster runtime + fewer node expansions\n\nTakeaway: If your graph is unweighted and you need the shortest path, bidirectional search is one of the cleanest graph optimizations.\n\nBe honest—would you use Bidirectional BFS in an interview the moment you see an unweighted shortest-path problem? 🤔\n\nLearn more at https://kreggscode.com and try app experiments at https://kreggscode.com/apps/ and follow @kreggscode.",
-  "fb_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡\n\nInstead of exploring from just the start (classic BFS), we run two simultaneous BFS searches—one from the start and one from the goal. The moment the two frontiers meet, we reconstruct the shortest path with far fewer node expansions.\n\nFor code + interactive learning, visit https://kreggscode.com and try tools at https://kreggscode.com/apps/ (follow @kreggscode).",
-  "yt_description": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡ (Chicago Loop visualization)\n\nIn this Short, we run Bidirectional BFS on a real grid-style city map: one BFS from the start and one BFS from the goal. When the two frontiers meet, we stitch parents to reconstruct the shortest path—often cutting the explored search space dramatically.\n\nSearch-optimized keywords: bidirectional bfs explained, meeting in the middle, graph optimization, coding interview prep, shortest path in an unweighted graph.\n\nTry it / learn more:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalBFS #GraphAlgorithms #CodingInterview #DataStructures #kreggscode",
-  "threads_caption": "Bidirectional BFS is the “meet in the middle” shortest-path hack: two BFS waves start from start+goal, and once they intersect, you stitch the path. Less exploring, faster answers. Try it: https://kreggscode.com",
-  "algo": "Bidirectional BFS",
-  "palette": "Hotrod",
-  "city": "Chicago (Loop)",
-  "lat": 41.8781,
-  "lng": -87.6298,
+  "title": "DFS on New York (SoHo) ⚡",
+  "description": "Visualizing DFS pathfinding on New York (SoHo)",
+  "ig_caption": "Depth First Search (DFS) Traversal on Real Street Maps: what happens when DFS follows the first available street intersection… until it dead-ends? ⚡\n\nHere’s the DFS reality on a city graph:\n• Model intersections as nodes, streets as edges (optionally weighted for distance)\n• DFS uses a stack/recursion to go “as deep as possible” before backtracking\n• We mark visited to prevent loops (critical on street grids + one-way edges)\n• Traversal order can differ dramatically from BFS—DFS may reach the goal later/earlier depending on neighbor ordering\n\nTakeaway: DFS is powerful for exploration, cycle detection, and connected components—just remember its path can be non-shortest unless you add constraints.\n\nDebate question: If your city map has lots of side streets, should an AI planner prefer DFS (deep exploration) or BFS (level-by-level) for fastest routing?\n\nTry the interactive visual tooling here:\n• https://kreggscode.com\n• https://kreggscode.com/apps/\nFollow for more graph theory + LeetCode-style insights: @kreggscode",
+  "fb_caption": "Depth First Search (DFS) Traversal on Real Street Maps: DFS explores a street-graph by going deep first, using a stack/recursion and backtracking at dead-ends. Intersections = nodes, streets = edges, and visited-tracking prevents infinite loops.\n\nWant to visualize graph traversal and experiment with DFS/BFS mechanics? Start here: https://kreggscode.com and explore apps/tools at https://kreggscode.com/apps/ (follow @kreggscode).",
+  "yt_description": "Depth First Search (DFS) Traversal on Real Street Maps — what happens when DFS explores real city street intersections? ⚡\n\nIn this Short: we visualize graph traversal where intersections are nodes and streets are edges, then run DFS to show deep-first exploration + backtracking.\n\nSearch keywords: dfs algorithm explained, depth first search visualised, graph traversal, leetcode graph theory\n\nTry it / learn more:\n• https://kreggscode.com\n• https://kreggscode.com/apps/\n• https://www.instagram.com/kreggscode/\n\nFollow @kreggscode for more coding + algorithm visuals.\n\n#Shorts #DFS #GraphTraversal #LeetCode #Algorithms",
+  "threads_caption": "DFS on real street maps: go deep, hit a dead-end, then backtrack. That “detour feeling” is exactly how depth-first exploration works. Want to visualize it interactively? https://kreggscode.com",
+  "algo": "DFS",
+  "palette": "Cyberpunk",
+  "city": "New York (SoHo)",
+  "lat": 40.7233,
+  "lng": -73.9988,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionalbfs",
-    "#graphalgorithms",
-    "#meetinthemiddle",
-    "#codinginterviewprep"
+    "#dfs",
+    "#graphtraversal",
+    "#algorithms",
+    "#leetcode"
   ]
 }
