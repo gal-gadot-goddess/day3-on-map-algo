@@ -342,5 +342,6 @@
   "San Francisco (Mission District)-Bidirectional Dijkstra",
   "New York (SoHo)-Greedy Best-First",
   "Chicago (Loop)-Bidirectional BFS",
-  "New York (SoHo)-DFS"
+  "New York (SoHo)-DFS",
+  "London (Soho)-Bidirectional A*"
 ]
