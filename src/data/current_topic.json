@@ -1,20 +1,20 @@
 {
-  "title": "DFS on New York (SoHo) ⚡",
-  "description": "Visualizing DFS pathfinding on New York (SoHo)",
-  "ig_caption": "Depth First Search (DFS) Traversal on Real Street Maps — what happens when DFS explores city intersections ⚡\n\nIn this visualization, we convert a real street area (like Amsterdam’s canals & junctions) into a graph: intersections = nodes, street segments = edges. Then DFS walks using a stack-like approach: pick a neighbor, go as deep as possible, and only backtrack when it hits a dead end.\n\nKey DFS mechanics (why the path looks “wild”):\n• It’s a graph traversal that prioritizes depth, not shortest distance.\n• The traversal depends on neighbor ordering (try flipping it and the route changes).\n• DFS uses recursion or an explicit stack; both create the same backtracking behavior.\n\nTakeaway: DFS is great for exploring, testing connectivity, and finding components—but for shortest paths, you typically want BFS or Dijkstra.\n\nDebate question: Should “city routing” prefer DFS’s deep exploration or BFS’s level-by-level certainty?\n\nLearn more + build visuals:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\n\nFollow @kreggscode for more graph theory & coding reels.",
-  "fb_caption": "Depth First Search (DFS) Traversal on Real Street Maps — DFS dives deep into a graph first, then backtracks when it can’t go further. This is the core idea behind graph traversal (nodes/intersections + edges/streets), and it’s the same mental model used in many LeetCode graph theory problems.\n\nExplore tutorials & apps: https://kreggscode.com and https://kreggscode.com/apps/",
-  "yt_description": "Depth First Search (DFS) Traversal on Real Street Maps — what happens when Depth First Search explores real city street intersections? ⚡\n\nIn this Short, we visualize DFS on a real-street-like graph: intersections are nodes, street segments are edges. Watch the stack/recursion behavior drive depth-first traversal, then backtrack at dead ends.\n\nSearch-optimized keywords: dfs algorithm explained, depth first search visualised, graph traversal, leetcode graph theory.\n\nTry the interactive tools:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #dfs #graphtraversal #leetcode #kreggscode",
-  "threads_caption": "DFS on real street graphs = deep dive, then backtrack. That “spiderweb” isn’t random—it’s stack order + neighbor ordering. Try it and compare vs BFS routing. https://kreggscode.com",
-  "algo": "DFS",
-  "palette": "Cyberpunk",
-  "city": "New York (SoHo)",
-  "lat": 40.7233,
-  "lng": -73.9988,
+  "title": "Greedy Best-First in Rome: rushes fast ⚡",
+  "description": "Watch how Greedy Best-First follows the heuristic “closest to goal” on a real-world style Rome street graph. It’s lightning-quick until a deceptive shortcut makes it fail—so let’s compare the behavior you’ll see versus A*.",
+  "ig_caption": "Greedy Best-First Search vs A*: Pathfinding Comparison — Why it rushes toward the destination ⚡ (and when it fails)\n\nIn this Rome (Centro Storico) map visualization, Greedy Best-First always picks the node with the lowest heuristic h(n) to the goal.\n\nWhat you’re seeing (the mechanics):\n• Frontier choice: priority queue ordered by h(n) only (NOT g(n) cost so far)\n• Exploration bias: it greedily “looks like it’s getting closer” every step\n• Failure mode: if the heuristic is misleading (local minima / deceptive corridors), it can commit to a path that later turns expensive or dead-ends\n\nGreedy vs A* (the key technical difference):\n• Greedy: priority = h(n) → fast decisions, no guarantee of optimality\n• A*: priority = g(n) + h(n) → balances “cost-so-far” with “cost-to-go,” usually more reliable\n\nTakeaway: If your heuristic is good and the map structure is kind, greedy feels instant. If your heuristic lies, greedy can sprint into trouble.\n\nDebate question: On real maps (with turns, traffic constraints, one-ways), would you rather optimize for speed (Greedy) or correctness (A*)?\n\nTry the interactive demos here:\nhttps://kreggscode.com\nApps: https://kreggscode.com/apps/\nFollow: https://www.instagram.com/kreggscode/",
+  "fb_caption": "Greedy Best-First Search vs A*: Pathfinding Comparison—why Greedy rushes toward the destination ⚡ and when heuristic pathfinding fails. \n\nIn graph search, Greedy Best-First prioritizes nodes using ONLY h(n) (estimated distance to the goal). That makes it fast, but it ignores g(n) (actual cost so far), so it can get trapped by a misleading heuristic.\n\nExplore and experiment with algorithms here:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/",
+  "yt_description": "Greedy Best-First Search vs A*: Pathfinding Comparison — Why Greedy Best-First Search rushes toward destinations and when it fails ⚡\n\nIn this Short, we visualize heuristic pathfinding on a Rome-style street graph using the algorithm 'Greedy Best-First'. You’ll see how it prioritizes nodes by h(n) only, which can be blazingly fast—or catastrophically wrong when the heuristic is deceptive.\n\nKeywords: greedy best first search, heuristic pathfinding, greedy vs a star, artificial intelligence algorithms, graph search, priority queue.\n\nTry interactive visualizations:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #Pathfinding #AIAlgorithms #GreedyBestFirst #AStar #kreggscode",
+  "threads_caption": "Greedy Best-First feels magical—until the heuristic misleads it into a dead end. That’s why Greedy vs A* is a real trade: speed vs reliability. See demos at https://kreggscode.com",
+  "algo": "Greedy Best-First",
+  "palette": "Fire & Ice",
+  "city": "Rome (Centro Storico)",
+  "lat": 41.9028,
+  "lng": 12.4964,
   "hashtags": [
     "#kreggscode",
-    "#dfs",
-    "#algorithms",
-    "#coding",
-    "#artificialintelligence"
+    "#greedybestfirst",
+    "#heuristicpathfinding",
+    "#a_star",
+    "#pathfindingvisualization"
   ]
 }
