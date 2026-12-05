@@ -343,5 +343,6 @@
   "New York (SoHo)-Greedy Best-First",
   "Chicago (Loop)-Bidirectional BFS",
   "New York (SoHo)-DFS",
-  "London (Soho)-Bidirectional A*"
+  "London (Soho)-Bidirectional A*",
+  "New York (SoHo)-DFS"
 ]
