@@ -1,24 +1,13 @@
-Here's a detailed, educational, and technical Instagram caption for your coding visualization video:
+Here's a detailed, educational, and technical Instagram caption for your coding visualization video, incorporating all your requested elements:
 
 ---
 
-**Real Map Implementation of Bidirectional Dijkstra 🚀**
+**Real Map Implementation of Bidirectional BFS**
 
-Ever wondered how navigation apps find the quickest route? Meet Bidirectional Dijkstra, the ultimate optimizer for finding the shortest path in a graph. Unlike its unidirectional counterpart, Bidirectional Dijkstra executes *two* searches simultaneously: one starting from the source node and another from the destination node.
+Navigating complexity efficiently? Meet Bidirectional BFS! 🌐 Unlike a standard Breadth-First Search that expands outwards from a single source, Bidirectional BFS initiates *two* simultaneous searches: one from the starting node and another from the target node. These searches grow like ripples on a pond, expanding layer by layer. Each search prioritizes visiting neighbors that are closer to its respective "shore." For this, we typically leverage **Queues** (FIFO - First-In, First-Out) for both forward and backward searches, ensuring we explore level by level in each direction. When these two search frontiers meet, we've successfully found a path! This "meeting in the middle" strategy can drastically reduce the search space, especially in large graphs, often by as much as 50% compared to a unidirectional search.
 
-**How it works:**
-At each step, both the forward and backward searches prioritize exploring neighbors that are "closer" to their respective starting points. This prioritization is typically managed by a **Priority Queue**, which stores nodes along with their current shortest-path distances, ensuring we always expand from the most promising candidates. The searches continue, expanding outwards like ripples in a pond, until they meet. The "meeting point" signifies the intersection of the two search frontiers. The shortest path is then constructed by combining the path from the source to the meeting point and the path from the destination to the meeting point. This parallel exploration significantly reduces the search space compared to a single unidirectional search, especially in large graphs.
+This isn't just abstract theory! We've brought Bidirectional BFS to life using a real-world map of Lisbon's historic Alfama district. 🇵🇹 Here, each intersection is a **node**, and the connecting streets form the **edges** of our graph. The red and green lines you see are the **visited edges**, meticulously charted by our forward and backward searches, respectively. When these colored explorations intersect, the algorithm has found its optimal meeting point, and the vibrant yellow line beautifully illustrates the computed shortest path between our start and end points. While grid-based BFS often assumes uniform edge weights, real roads present varying traversal times (traffic, one-way streets). Our implementation implicitly handles this by considering street segments as edges, and the BFS naturally finds the path with the fewest "hops" (streets), which serves as a strong proxy for shortest travel time in many scenarios.
 
-**Bringing SoMa to Life as a Graph:**
-This visualization showcases Bidirectional Dijkstra on a real-world map of San Francisco's SoMa district. We've transformed this urban landscape into a graph where:
-*   **Nodes (Vertices):** Represent street intersections.
-*   **Edges:** Represent the streets connecting these intersections.
-*   **Weights:** The edges are weighted by factors like distance and real-time traffic data (though for this demo, we're primarily focusing on distance for clarity).
-
-The **red and green lines** you see are the "visited edges" – the paths explored by our forward (green) and backward (red) Dijkstra searches, respectively. They illustrate how the algorithm efficiently prunes the search space by exploring from both ends. The **yellow line** is the magic! It represents the computed shortest path, identified once the two search frontiers successfully meet and the optimal route is determined.
-
-It's important to note that the complexity of real-world road networks, with their varying densities and potential for traffic, can present different challenges and efficiencies compared to idealized grid graphs. Bidirectional Dijkstra's advantage shines particularly in these complex, large-scale environments.
-
-#realmapimplementation #bidirectionaldijkstra #coding #algorithmdemo #graphtheory #maps #navigation #softwaredevelopment #cs #computer science #datastrctures #pathfinding #optimization #sanfrancisco #soma #tech
+#realmapimplementation #bidirectionalbfs #coding #graphtheory #algorithm #computer science #lisbon #alfama #pathfinding #data structures #tech #education #visualization #codingisfun #softwaredevelopment
 
 ---
