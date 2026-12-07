@@ -348,5 +348,6 @@
   "Rome (Centro Storico)-Greedy Best-First",
   "San Francisco (SoMa)-Bidirectional Dijkstra",
   "Lisbon (Alfama)-Bidirectional BFS",
-  "Lisbon (Baixa)-Bidirectional A*"
+  "Lisbon (Baixa)-Bidirectional A*",
+  "San Francisco (Mission District)-DFS"
 ]
