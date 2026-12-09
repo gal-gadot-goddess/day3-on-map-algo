@@ -350,5 +350,6 @@
   "Lisbon (Alfama)-Bidirectional BFS",
   "Lisbon (Baixa)-Bidirectional A*",
   "San Francisco (Mission District)-DFS",
-  "Chicago (Loop)-Bidirectional A*"
+  "Chicago (Loop)-Bidirectional A*",
+  "Singapore (Marina Bay)-Greedy Best-First"
 ]

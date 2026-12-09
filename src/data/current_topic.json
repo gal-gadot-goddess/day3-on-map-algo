@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional A* on Chicago: Real-Map Routing ⚡",
-  "description": "Watch Bidirectional A* split the search from start and goal at the same time—cutting work while keeping optimality. This real-map visualization shows how autonomous vehicle routing ideas adapt to city-scale graphs.",
-  "ig_caption": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm—how autonomous vehicles and routing AI calculate optimal routes in milliseconds ⚡\n\nHere’s the fast trick: instead of expanding outward from just the start, Bidirectional A* runs TWO A* searches simultaneously—forward from the start and backward from the goal.\n\n🔁 Mechanic (why it’s faster)\n• Forward search: guided by g(n)+h(n) toward the goal\n• Backward search: guided by g(n)+h_r(n) toward the start\n• When the two frontiers meet, we stitch the best route together\n\n🧠 What you’re seeing on the map (graph search)\n• City intersections = nodes, roads = weighted edges\n• Heuristics (h) estimate remaining cost using geometry\n• Meeting point reduces total expansions vs single-direction A*\n\n✅ Takeaway: Bidirectional A* often slashes the search space, making real-time routing more practical.\n\nQuestion for you: If the heuristic is slightly wrong, does bidirectional search still feel “safer” than classic A*—or can it amplify mistakes?\n\nLearn + build with me: https://kreggscode.com\nApps & experiments: https://kreggscode.com/apps/\n\nTag me: @kreggscode",
-  "fb_caption": "Bidirectional A* on a real city grid: two coordinated A* searches (from start and goal) expand until their paths meet, often reducing the number of explored intersections. Want to build your own pathfinding visualizations? Visit https://kreggscode.com and explore tools at https://kreggscode.com/apps/.",
-  "yt_description": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm (Chicago Loop) ⚡ How autonomous vehicle routing AI calculates optimal routes in milliseconds!\n\nIn this Short, we visualize Bidirectional A* on a real map graph: intersections are nodes, roads are weighted edges, and two A* searches run from start and goal until the frontiers meet for an efficient optimal path.\n\nSearch keywords: bidirectional a star, autonomous vehicle routing, pathfinding algorithms, how gps works, real map pathfinding.\n\nTry it / learn more:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #pathfinding #algorithms #Astar #coding",
-  "threads_caption": "Bidirectional A* = 2 searches (start+goal) that meet in the middle ⚡ Less exploration, same optimal goal. Want the visuals + code experiments? https://kreggscode.com",
-  "algo": "Bidirectional A*",
-  "palette": "Joker",
-  "city": "Chicago (Loop)",
-  "lat": 41.8837,
-  "lng": -87.6244,
+  "title": "Greedy Best-First on Singapore: Fast or False? ⚡",
+  "description": "Watch Greedy Best-First rush toward the goal using only a heuristic, not path cost—like a “shortcut mentality” on a real grid map. You’ll see exactly when it looks brilliant and when it gets trapped by misleading distance estimates.",
+  "ig_caption": "Greedy Best-First Search vs A*: Pathfinding Comparison — why it rushes toward destinations ⚡\n\nOn a map, Greedy Best-First picks the next node with the lowest heuristic h(n) (typically straight-line distance to the target). That means it ignores how costly the path-so-far g(n) has been—so it’s fast to “look right”… until the heuristic lies.\n\nIn this visualization (Singapore, Marina Bay grid):\n• ✅ Greedy Best-First moves quickly toward the goal when the heuristic matches reality.\n• ❌ It can fail when there’s a tempting “nearby” corridor that later forces huge detours.\n• 🧠 A* uses f(n)=g(n)+h(n), balancing progress + direction—often avoiding greedy traps.\n\nTakeaway: Greedy Best-First is great for speed when heuristics are reliable; for optimal paths, greedy vs A* is usually where A* wins.\n\nDebate: Would you rather have the fastest “probably good” route (Greedy) or the safer “guaranteed better” route (A*)?\n\nTry more + build your own visuals:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\n\nFollow @kreggscode for more AI/algorithms coding reels: https://www.instagram.com/kreggscode/",
+  "fb_caption": "Greedy Best-First is a graph search that chooses the next node using only the heuristic h(n) (distance-to-go), which makes it feel like it’s “racing” the destination. In this Singapore (Marina Bay) visualization, you’ll see how it can look amazing on some layouts—and fail when the heuristic misleads.\n\nWant to experiment with pathfinding + algorithms? https://kreggscode.com and https://kreggscode.com/apps/ (more interactive demos).",
+  "yt_description": "Greedy Best-First Search vs A*: Pathfinding Comparison — why Greedy rushes toward destinations and when it fails ⚡\n\nIn this #Shorts visualization, we run Greedy Best-First on a real city grid (Singapore, Marina Bay). You’ll see how it selects nodes using only the heuristic h(n), why it can get trapped by misleading estimates, and how that differs from greedy vs A* (where A* balances g(n)+h(n)).\n\nKeywords: greedy best first search, heuristic pathfinding, greedy vs a star, artificial intelligence algorithms\n\nExplore and build: https://kreggscode.com\nApps/Demos: https://kreggscode.com/apps/\nInstagram: https://www.instagram.com/kreggscode/\n\n#Shorts #Pathfinding #AStar #GreedyBestFirst #ArtificialIntelligence #Algorithms #kreggscode",
+  "threads_caption": "Greedy Best-First hurries toward the goal by minimizing only h(n)—so it’s fast… until the heuristic lies. Want interactive pathfinding demos? https://kreggscode.com",
+  "algo": "Greedy Best-First",
+  "palette": "Magma",
+  "city": "Singapore (Marina Bay)",
+  "lat": 1.2834,
+  "lng": 103.8607,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionala",
-    "#bidirectionalastar",
-    "#pathfindingalgorithms",
-    "#autonomousvehiclerouting"
+    "#greedybestfirst",
+    "#algorithms",
+    "#coding",
+    "#artificialintelligence"
   ]
 }
