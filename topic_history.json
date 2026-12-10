@@ -352,5 +352,6 @@
   "San Francisco (Mission District)-DFS",
   "Chicago (Loop)-Bidirectional A*",
   "Singapore (Marina Bay)-Greedy Best-First",
-  "Lisbon (Alfama)-Bidirectional Dijkstra"
+  "Lisbon (Alfama)-Bidirectional Dijkstra",
+  "London (Southwark)-Bidirectional BFS"
 ]
