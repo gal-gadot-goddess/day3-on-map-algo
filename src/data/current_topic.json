@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional BFS in Lisbon: Meeting in the Middle ⚡",
-  "description": "Watch two simultaneous BFS frontiers expand from start and goal across Lisbon’s streets—then stop the moment they meet. This is Bidirectional BFS: why meeting in the middle can cut the effective search space dramatically.",
-  "ig_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — here’s how 2 simultaneous searches can feel like “double speed” ⚡\n\nInstead of expanding outward from only the start, Bidirectional BFS runs BFS from:\n1) Start (forward frontier)\n2) Goal (backward frontier)\n\nWhen any node shows up in both visited sets, we’ve found a shortest path and can reconstruct it via parent pointers.\n\n🧠 What changes in the graph search?\n- You reduce the depth you explore on each side (roughly halving the search depth).\n- If branching factor is b, unidirectional BFS explores ~b^d nodes; bidirectional can approach ~b^(d/2) + b^(d/2).\n- Total work drops massively when the graph is large and the shortest path length isn’t tiny.\n\n📍 In this visualization: Lisbon (Alfama)\n- Red = forward BFS frontier\n- Blue = backward BFS frontier\n- Yellow = meeting point where the paths connect\n\n✅ Takeaway: Bidirectional BFS is a graph optimization idea you can use in interviews—especially for shortest paths on unweighted graphs.\n\nQuestion for debate: If both BFS’s run at the same time, when does bidirectional BFS *not* give a big win (graph structure, edge directions, or memory limits)?\n\nLearn more and grab the code examples: https://kreggscode.com \nApps + practice visualizations: https://kreggscode.com/apps/\nFollow: @kreggscode",
-  "fb_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡\n\nInstead of searching from only the start, this technique launches BFS from both the start and the goal at the same time. As soon as the two frontiers meet, you’ve found a shortest path—often with far fewer node expansions.\n\nWant to code it alongside real visualizations? https://kreggscode.com and https://kreggscode.com/apps/",
-  "yt_description": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — launch two simultaneous searches and stop when the frontiers meet ⚡\n\nIn this Lisbon (Alfama) map visualization, Bidirectional BFS expands from BOTH the start and the goal, then reconstructs the shortest path using parent pointers once the searches intersect.\n\nKey terms: bidirectional bfs explained, meeting in the middle, graph optimization, coding interview prep.\n\nTry it + learn with practice: \nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalBFS #GraphSearch #CodingInterview #Algorithms #ShortestPath",
-  "threads_caption": "Bidirectional BFS = 2 frontiers, 1 shortest path. When start + goal “meet in the middle,” you cut the effective search depth and often massively reduce expansions. Code practice + visuals: https://kreggscode.com",
+  "title": "Bidirectional BFS in Seoul: Meeting in Middle ⚡",
+  "description": "Watch Bidirectional BFS route you across a real-like grid by expanding from both start and goal at the same time. When the two frontiers meet, the path is stitched together with far fewer node visits than classic BFS.",
+  "ig_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡ How launching two simultaneous searches doubles graph traversal speed? \n\nIn this Seoul (Mapo-gu) map-walk visual, BFS runs from BOTH ends: \n1) Forward frontier from the start node \n2) Backward frontier from the goal node \n3) The moment the frontiers collide, we’ve found a shortest path \n\nWhy it’s faster: classic BFS explores outward layer-by-layer until it hits the target, which can explode in branching factor. Bidirectional BFS reduces depth work from ~d to ~d/2 on both sides, shrinking the explored search space dramatically. \n\nCoding interview prep takeaway: Maintain two queues + two parent maps (forwardParents, backwardParents). On meeting, backtrack from the meeting node to start and to goal, then concatenate. \n\nDebate: In practice, when do you think bidirectional BFS loses its edge—dense graphs, weighted edges, or small search radii? 👇 \n\nTry the interactive builds: https://kreggscode.com and practice apps here: https://kreggscode.com/apps/ (and follow @kreggscode).",
+  "fb_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡ \nThink classic BFS expands from just one side; Bidirectional BFS expands from start and goal at the same time. When the frontiers meet, you reconstruct the shortest path with far fewer node visits. \n\nLearn more at https://kreggscode.com and explore apps at https://kreggscode.com/apps/ (follow @kreggscode).",
+  "yt_description": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡\nHow launching two simultaneous searches doubles graph traversal speed! In this Seoul Mapo-gu visualization, we run BFS from both the start and the goal, then stitch the shortest path the instant the two frontiers meet.\n\nKeywords: bidirectional bfs explained, meeting in the middle, graph optimization, coding interview prep, shortest path on unweighted graphs.\n\nOfficial links:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalBFS #GraphSearch #CodingInterviewPrep #kreggscode",
+  "threads_caption": "Bidirectional BFS is the “meeting in the middle” hack ⚡ Two frontiers, fewer visited nodes, same shortest path guarantee. Want to practice it interactively? https://kreggscode.com",
   "algo": "Bidirectional BFS",
-  "palette": "Joker",
-  "city": "Lisbon (Alfama)",
-  "lat": 38.7129,
-  "lng": -9.1277,
+  "palette": "Magma",
+  "city": "Seoul (Mapo-gu)",
+  "lat": 37.5563,
+  "lng": 126.9104,
   "hashtags": [
     "#kreggscode",
     "#bidirectionalbfs",
-    "#graphalgorithms",
+    "#graphoptimization",
     "#codinginterviewprep",
-    "#datastructures"
+    "#meetinthemiddle"
   ]
 }
