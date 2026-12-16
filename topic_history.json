@@ -359,5 +359,6 @@
   "New York (SoHo)-Greedy Best-First",
   "New York (SoHo)-DFS",
   "Lisbon (Alfama)-Bidirectional BFS",
-  "Seoul (Mapo-gu)-Bidirectional BFS"
+  "Seoul (Mapo-gu)-Bidirectional BFS",
+  "Austin (Downtown)-DFS"
 ]
