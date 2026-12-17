@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional Dijkstra on SF: High-Scale Routing ⚡",
-  "description": "Watch Bidirectional Dijkstra find a shortest path on a city grid by expanding from start and goal at the same time. The visualization shows how meeting in the middle can shrink the search space for route planning at scale.",
-  "ig_caption": "Bidirectional Dijkstra: How Modern Route Planners Scale 🚦 Inside high-scale navigation engines—this is Bidirectional Dijkstra visualised ⚡\n\n🧠 What you’re seeing (step-by-step):\nFrom the START, we run a Dijkstra frontier forward.\nFrom the GOAL, we run a Dijkstra frontier backward (using the reverse edges).\nAt each tick, we expand the currently cheaper frontier step, and we stop when the frontiers meet with the best-known combined distance.\n\n⚙️ Why it scales:\nClassic Dijkstra explores outward everywhere.\nBidirectional Dijkstra targets “where the answer must be” by squeezing the remaining work toward the meeting point.\nResult: fewer node relaxations and faster responses for shortest path at scale—especially on large, weighted graphs.\n\n💡 Software engineering takeaway:\nIn real systems, you still need good data structures (priority queues), careful stopping criteria (min of frontier distances), and correctness checks when frontiers overlap.\n\n🤔 Debate question: Should route planning default to bidirectional search, or do heuristics (A*/ALT) usually win in production?\n\nLearn the implementation patterns at https://kreggscode.com and try the practical code labs on https://kreggscode.com/apps/\n\nWant more city-route visuals? Follow @kreggscode",
-  "fb_caption": "Bidirectional Dijkstra is how modern route planners can speed up shortest-path graph search: run Dijkstra forward from the start and backward from the goal, then stop when the best combined path is found as the frontiers meet. Want the implementation + engineering patterns? Visit https://kreggscode.com and explore apps/labs at https://kreggscode.com/apps/.",
-  "yt_description": "Bidirectional Dijkstra: How Modern Route Planners Scale ⚡ Inside high-scale navigation engines—Bidirectional Dijkstra visualised on a city grid!\n\nIn this Short, you’ll see how Bidirectional Dijkstra finds the shortest path by running two Dijkstra searches (start→goal and goal→start) and stopping when the frontiers meet with the best-known combined distance.\n\nSearch-optimized keywords: bidirectional dijkstra algorithm, shortest path at scale, route planning engine, software engineering, graph search, weighted graphs.\n\nTry the code + labs: https://kreggscode.com | https://kreggscode.com/apps/\nFollow on Instagram: https://www.instagram.com/kreggscode/\n\n#Shorts #dijkstra #pathfinding #graphalgorithms #softwareengineering #kreggscode",
-  "threads_caption": "Bidirectional Dijkstra scales shortest paths by expanding from BOTH ends—then meeting in the middle with the best combined distance. Want the engineering patterns + visual code labs? https://kreggscode.com",
+  "title": "Bidirectional Dijkstra in Singapore: Scale Routing ⚡",
+  "description": "Watch Bidirectional Dijkstra shrink the search space by running two Dijkstra frontiers—one from start, one from goal—until they meet. In this real-city grid, you’ll see why modern route planning engines can feel “instant” even at scale.",
+  "ig_caption": "Bidirectional Dijkstra: How Modern Route Planners Scale — inside high-scale navigation engines: visualized ⚡\n\nYou’re watching two simultaneous searches instead of one:\n1) Forward frontier: start → …\n2) Backward frontier: goal → …\n\nEach side expands the cheapest distances first, but they *stop early* when the wavefronts meet. That’s the core win: fewer explored nodes, less work per query, faster shortest-path answers.\n\nWhat to look for in the animation:\n• Expanding rings from both ends\n• The “meeting” point where paths connect\n• The moment the algorithm can terminate without scanning the entire map\n\nTakeaway: when you can run a reverse search safely, Bidirectional Dijkstra often finds the shortest path with dramatically reduced exploration—perfect for route planning engine pipelines.\n\nDebate question: Should route planners always use bidirectional search, or are there cases where one-direction Dijkstra still wins? 👀\n\nExplore the full code + visual tools at https://kreggscode.com and the apps here: https://kreggscode.com/apps/\nFollow @kreggscode for more algorithm engineering.",
+  "fb_caption": "Bidirectional Dijkstra is a graph search upgrade for shortest path at scale: it runs two Dijkstra expansions (from start and from goal) and stops early when the frontiers meet. Want to play with visual pathfinding tools and see how route planning engines think? Learn more at https://kreggscode.com and browse apps at https://kreggscode.com/apps/.",
+  "yt_description": "Bidirectional Dijkstra: How Modern Route Planners Scale — Inside high-scale navigation engines: Bidirectional Dijkstra visualised ⚡\n\nIn this Short, you’ll see how Bidirectional Dijkstra solves shortest path faster by running two frontiers: one expanding from the start and one from the goal, then terminating when they connect. Perfect for understanding bidirectional dijkstra algorithm, route planning engine behavior, and shortest path at scale.\n\nTry it + more projects:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #bidirectional #dijkstra #pathfinding #softwareengineering",
+  "threads_caption": "Bidirectional Dijkstra makes routing feel “instant” by expanding from both start & goal and stopping the moment the frontiers meet ⚡ See the visualization + tools: https://kreggscode.com",
   "algo": "Bidirectional Dijkstra",
-  "palette": "Fire & Ice",
-  "city": "San Francisco (Mission Bay)",
-  "lat": 37.7749,
-  "lng": -122.3933,
+  "palette": "Joker",
+  "city": "Singapore (Downtown Core)",
+  "lat": 1.2897,
+  "lng": 103.8501,
   "hashtags": [
     "#kreggscode",
     "#bidirectionaldijkstra",
-    "#bidirectional",
-    "#dijkstra",
-    "#pathfinding"
+    "#algorithms",
+    "#coding",
+    "#artificialintelligence"
   ]
 }

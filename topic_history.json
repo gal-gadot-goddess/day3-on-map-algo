@@ -363,5 +363,6 @@
   "Austin (Downtown)-DFS",
   "San Francisco (SoMa)-Greedy Best-First",
   "San Francisco (SoMa)-Bidirectional A*",
-  "San Francisco (Mission Bay)-Bidirectional Dijkstra"
+  "San Francisco (Mission Bay)-Bidirectional Dijkstra",
+  "Singapore (Downtown Core)-Bidirectional Dijkstra"
 ]
