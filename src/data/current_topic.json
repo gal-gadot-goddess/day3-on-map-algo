@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional A* in San Francisco: Real-Time Routing ⚡",
-  "description": "Watch Bidirectional A* meet in the middle to find a fast, low-cost route on a real city map. Perfect for understanding how routing AI speeds up search for autonomous vehicle paths.",
-  "ig_caption": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm—how routing AI finds the best route in milliseconds ⚡\n\nIn this SoMa (SF) visualization, two A* searches run at once: one from the start and one from the goal. Each side expands the most “promising” frontier using f(n)=g(n)+h(n), but together they shrink the search space fast.\n\n✅ Why it’s faster: when the forward and backward frontiers collide, you stop early with a near-optimal path.\n✅ Graph reality check: road networks are weighted graphs (time/distance), and the heuristic (h) steers exploration.\n✅ Autonomy tie-in: this is the kind of efficiency you want before a vehicle commits to a maneuver.\n\nTakeaway: When the heuristic is good, Bidirectional A* can drastically reduce expansions vs. one-direction A*.\n\nDebate question: Should autonomous routing always prioritize the fewest nodes expanded—or the safest “robust” route under uncertainty?\n\nLearn more at https://kreggscode.com and explore the app tools at https://kreggscode.com/apps/ . Follow along: @kreggscode",
-  "fb_caption": "Bidirectional A* on real maps = two A* searches working from both ends until they meet, reducing explored nodes and accelerating route discovery. In this San Francisco (SoMa) visualization, you’ll see how graph search + heuristics (f(n)=g(n)+h(n)) produce fast, near-optimal paths for routing AI. More at https://kreggscode.com and https://kreggscode.com/apps/ .",
-  "yt_description": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm—how autonomous vehicle routing AI calculates optimal routes in milliseconds ⚡\n\nIn this Short, Bidirectional A* runs two A* searches at once (start → goal, and goal → start) over a weighted city road graph, then stops when the frontiers meet. You’ll see how pathfinding algorithms use g-cost + heuristic h-cost to reduce expansions and find a low-cost route faster.\n\nTry the interactive tools: https://kreggscode.com | https://kreggscode.com/apps/ | https://www.instagram.com/kreggscode/\n\nSearch keywords: bidirectional a star, autonomous vehicle routing, pathfinding algorithms, how gps works, graph search, heuristic.\n\n#Shorts #Pathfinding #AStar #BidirectionalAStar #Algorithms",
-  "threads_caption": "Bidirectional A* speeds up routing by searching from BOTH ends and stopping when the frontiers meet—less exploring, faster near-optimal paths ⚡ Learn more: https://kreggscode.com",
-  "algo": "Bidirectional A*",
-  "palette": "Joker",
-  "city": "San Francisco (SoMa)",
-  "lat": 37.7786,
-  "lng": -122.4027,
+  "title": "Bidirectional Dijkstra on SF: High-Scale Routing ⚡",
+  "description": "Watch Bidirectional Dijkstra find a shortest path on a city grid by expanding from start and goal at the same time. The visualization shows how meeting in the middle can shrink the search space for route planning at scale.",
+  "ig_caption": "Bidirectional Dijkstra: How Modern Route Planners Scale 🚦 Inside high-scale navigation engines—this is Bidirectional Dijkstra visualised ⚡\n\n🧠 What you’re seeing (step-by-step):\nFrom the START, we run a Dijkstra frontier forward.\nFrom the GOAL, we run a Dijkstra frontier backward (using the reverse edges).\nAt each tick, we expand the currently cheaper frontier step, and we stop when the frontiers meet with the best-known combined distance.\n\n⚙️ Why it scales:\nClassic Dijkstra explores outward everywhere.\nBidirectional Dijkstra targets “where the answer must be” by squeezing the remaining work toward the meeting point.\nResult: fewer node relaxations and faster responses for shortest path at scale—especially on large, weighted graphs.\n\n💡 Software engineering takeaway:\nIn real systems, you still need good data structures (priority queues), careful stopping criteria (min of frontier distances), and correctness checks when frontiers overlap.\n\n🤔 Debate question: Should route planning default to bidirectional search, or do heuristics (A*/ALT) usually win in production?\n\nLearn the implementation patterns at https://kreggscode.com and try the practical code labs on https://kreggscode.com/apps/\n\nWant more city-route visuals? Follow @kreggscode",
+  "fb_caption": "Bidirectional Dijkstra is how modern route planners can speed up shortest-path graph search: run Dijkstra forward from the start and backward from the goal, then stop when the best combined path is found as the frontiers meet. Want the implementation + engineering patterns? Visit https://kreggscode.com and explore apps/labs at https://kreggscode.com/apps/.",
+  "yt_description": "Bidirectional Dijkstra: How Modern Route Planners Scale ⚡ Inside high-scale navigation engines—Bidirectional Dijkstra visualised on a city grid!\n\nIn this Short, you’ll see how Bidirectional Dijkstra finds the shortest path by running two Dijkstra searches (start→goal and goal→start) and stopping when the frontiers meet with the best-known combined distance.\n\nSearch-optimized keywords: bidirectional dijkstra algorithm, shortest path at scale, route planning engine, software engineering, graph search, weighted graphs.\n\nTry the code + labs: https://kreggscode.com | https://kreggscode.com/apps/\nFollow on Instagram: https://www.instagram.com/kreggscode/\n\n#Shorts #dijkstra #pathfinding #graphalgorithms #softwareengineering #kreggscode",
+  "threads_caption": "Bidirectional Dijkstra scales shortest paths by expanding from BOTH ends—then meeting in the middle with the best combined distance. Want the engineering patterns + visual code labs? https://kreggscode.com",
+  "algo": "Bidirectional Dijkstra",
+  "palette": "Fire & Ice",
+  "city": "San Francisco (Mission Bay)",
+  "lat": 37.7749,
+  "lng": -122.3933,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionala",
-    "#bidirectionalastar",
-    "#pathfindingalgorithms",
-    "#autonomousvehiclerouting"
+    "#bidirectionaldijkstra",
+    "#bidirectional",
+    "#dijkstra",
+    "#pathfinding"
   ]
 }

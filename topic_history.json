@@ -362,5 +362,6 @@
   "Seoul (Mapo-gu)-Bidirectional BFS",
   "Austin (Downtown)-DFS",
   "San Francisco (SoMa)-Greedy Best-First",
-  "San Francisco (SoMa)-Bidirectional A*"
+  "San Francisco (SoMa)-Bidirectional A*",
+  "San Francisco (Mission Bay)-Bidirectional Dijkstra"
 ]
