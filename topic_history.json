@@ -364,5 +364,6 @@
   "San Francisco (SoMa)-Greedy Best-First",
   "San Francisco (SoMa)-Bidirectional A*",
   "San Francisco (Mission Bay)-Bidirectional Dijkstra",
-  "Singapore (Downtown Core)-Bidirectional Dijkstra"
+  "Singapore (Downtown Core)-Bidirectional Dijkstra",
+  "Barcelona (Eixample)-Greedy Best-First"
 ]

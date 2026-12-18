@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional Dijkstra in Singapore: Scale Routing ⚡",
-  "description": "Watch Bidirectional Dijkstra shrink the search space by running two Dijkstra frontiers—one from start, one from goal—until they meet. In this real-city grid, you’ll see why modern route planning engines can feel “instant” even at scale.",
-  "ig_caption": "Bidirectional Dijkstra: How Modern Route Planners Scale — inside high-scale navigation engines: visualized ⚡\n\nYou’re watching two simultaneous searches instead of one:\n1) Forward frontier: start → …\n2) Backward frontier: goal → …\n\nEach side expands the cheapest distances first, but they *stop early* when the wavefronts meet. That’s the core win: fewer explored nodes, less work per query, faster shortest-path answers.\n\nWhat to look for in the animation:\n• Expanding rings from both ends\n• The “meeting” point where paths connect\n• The moment the algorithm can terminate without scanning the entire map\n\nTakeaway: when you can run a reverse search safely, Bidirectional Dijkstra often finds the shortest path with dramatically reduced exploration—perfect for route planning engine pipelines.\n\nDebate question: Should route planners always use bidirectional search, or are there cases where one-direction Dijkstra still wins? 👀\n\nExplore the full code + visual tools at https://kreggscode.com and the apps here: https://kreggscode.com/apps/\nFollow @kreggscode for more algorithm engineering.",
-  "fb_caption": "Bidirectional Dijkstra is a graph search upgrade for shortest path at scale: it runs two Dijkstra expansions (from start and from goal) and stops early when the frontiers meet. Want to play with visual pathfinding tools and see how route planning engines think? Learn more at https://kreggscode.com and browse apps at https://kreggscode.com/apps/.",
-  "yt_description": "Bidirectional Dijkstra: How Modern Route Planners Scale — Inside high-scale navigation engines: Bidirectional Dijkstra visualised ⚡\n\nIn this Short, you’ll see how Bidirectional Dijkstra solves shortest path faster by running two frontiers: one expanding from the start and one from the goal, then terminating when they connect. Perfect for understanding bidirectional dijkstra algorithm, route planning engine behavior, and shortest path at scale.\n\nTry it + more projects:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #bidirectional #dijkstra #pathfinding #softwareengineering",
-  "threads_caption": "Bidirectional Dijkstra makes routing feel “instant” by expanding from both start & goal and stopping the moment the frontiers meet ⚡ See the visualization + tools: https://kreggscode.com",
-  "algo": "Bidirectional Dijkstra",
-  "palette": "Joker",
-  "city": "Singapore (Downtown Core)",
-  "lat": 1.2897,
-  "lng": 103.8501,
+  "title": "Greedy Best-First in Barcelona: Heuristic Rush ⚡",
+  "description": "Watch Greedy Best-First navigate Eixample streets using only a heuristic estimate to the goal—fast, but sometimes dangerously wrong. You’ll see exactly why it “rushes” and when it fails compared to Greedy vs A* behavior.",
+  "ig_caption": "Greedy Best-First Search vs A*: Pathfinding Comparison — Why Greedy Best-First Search rushes toward destinations and when it fails ⚡\n\nIn Barcelona’s Eixample map demo, each step picks the frontier node with the smallest heuristic h(n) = “how close I think I am to the goal.” That’s the core greedy idea: it ignores true path cost so it can sprint—until obstacles/cul-de-sacs make the local guess lie.\n\nTechnical breakdown (what to look for in the animation):\n• Priority = min(h(n)) only (no g(n) accumulated cost like A*).\n• This can produce non-optimal routes, extra backtracking, or getting trapped behind a “promising” shortcut that dead-ends.\n• In Greedy vs A* comparisons: A* balances g(n) + h(n), so it’s more systematic about total cost.\n\nTakeaway: Greedy Best-First Search is great when you only need a quick route and your heuristic is usually right; A* is safer when optimality matters.\n\nDebate question: Would you rather have a route fast (Greedy) or reliably shortest (A*)—even if it costs more compute?\n\nLearn more at https://kreggscode.com and try demos at https://kreggscode.com/apps/  \nFollow @kreggscode for more algorithm visualizations.",
+  "fb_caption": "Greedy Best-First Search is a graph search that always expands the next node with the smallest heuristic h(n)—it looks “goalward” and can find a path quickly. In our Barcelona (Eixample) visualization, watch how the heuristic can mislead the search into dead-ends, explaining Greedy Best-First Search vs A* pathfinding behavior.\n\nExplore more at https://kreggscode.com and tools at https://kreggscode.com/apps/.",
+  "yt_description": "Greedy Best-First Search vs A*: Pathfinding Comparison — Why Greedy Best-First Search rushes toward destinations and when it fails ⚡\n\nIn this Barcelona (Eixample) pathfinding visualization, we implement Greedy Best-First using ONLY a heuristic h(n) to choose the next node. You’ll see why it’s fast, how heuristic pathfinding can mislead, and how greedy vs a star differs in correctness and route quality.\n\n🔗 Learn more: https://kreggscode.com\n🔗 Try demos/apps: https://kreggscode.com/apps/\n🔗 Instagram: https://www.instagram.com/kreggscode/\n\n#Shorts #pathfinding #algorithms #artificialintelligence #greedy #astar #heuristic",
+  "threads_caption": "Greedy Best-First is the “I’ll be there soon” algorithm: it picks nodes by h(n) only. Fast when the heuristic is right—fails when it’s wrong. Watch the Barcelona map demo: https://kreggscode.com",
+  "algo": "Greedy Best-First",
+  "palette": "Fire & Ice",
+  "city": "Barcelona (Eixample)",
+  "lat": 41.3902,
+  "lng": 2.154,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionaldijkstra",
-    "#algorithms",
-    "#coding",
-    "#artificialintelligence"
+    "#greedybestfirst",
+    "#pathfinding",
+    "#heuristicpathfinding",
+    "#aialgorithms"
   ]
 }
