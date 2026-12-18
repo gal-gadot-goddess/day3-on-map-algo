@@ -366,5 +366,6 @@
   "San Francisco (Mission Bay)-Bidirectional Dijkstra",
   "Singapore (Downtown Core)-Bidirectional Dijkstra",
   "Barcelona (Eixample)-Greedy Best-First",
-  "New York (SoHo)-DFS"
+  "New York (SoHo)-DFS",
+  "New York (SoHo)-Bidirectional BFS"
 ]
