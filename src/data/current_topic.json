@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional BFS on New York (SoHo) ⚡",
-  "description": "Visualizing Bidirectional BFS pathfinding on New York (SoHo)",
-  "ig_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — how launching two simultaneous searches doubles graph traversal speed ⚡\n\nIn this Madrid (Centro) map route, we run Bidirectional BFS like a “split the crowd” strategy:\n• BFS-frontier A starts at the origin and expands level-by-level.\n• BFS-frontier B starts at the target and expands level-by-level.\n• The moment the two visited sets touch, we’ve found the shortest path length.\n\nWhy it’s faster: if the branching factor is b and the shortest path length is d, plain BFS explores ~O(b^d) nodes, while meeting in the middle explores roughly ~O(b^(d/2) + b^(d/2)) → about O(b^(d/2)). Same correctness, far less searching.\n\nCoding interview prep takeaway: track two queues + two parent maps (or predecessor pointers) and stop immediately on frontier intersection, then stitch both halves into one route.\n\nDebate question: In real-world graphs (uneven degrees, one-way streets, weighted-ish costs), does bidirectional BFS always beat standard BFS—or can the overhead cancel the gains?\n\nBuild it + go deeper: https://kreggscode.com and explore apps/visualizers at https://kreggscode.com/apps/\nFollow: @kreggscode",
-  "fb_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡\nInstead of searching from only the start (like classic BFS), we run two BFS searches at the same time—one from the start and one from the goal—then stop the instant the frontiers meet. That “meet in the middle” drastically reduces how many nodes we expand.\n\nTry the visuals and code at https://kreggscode.com and learn more apps/implementations at https://kreggscode.com/apps/.",
-  "yt_description": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — how launching two simultaneous searches doubles graph traversal speed ⚡\n\nIn this Short (Madrid Centro), we visualize Bidirectional BFS mechanics step-by-step: two BFS frontiers expand from start and goal, and the algorithm terminates as soon as the visited sets intersect, then reconstructs the shortest path.\n\nSearch-optimized keywords: bidirectional bfs explained, meeting in the middle, graph optimization, coding interview prep.\n\nOfficial links:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalBFS #GraphAlgorithms #CodingInterviewPrep #DataStructures #kreggscode",
-  "threads_caption": "Bidirectional BFS = two frontiers, one meeting point. Instead of exploring ~b^d, you explore about b^(d/2) + b^(d/2). Same shortest path, way less work. Build/visualize at https://kreggscode.com ⚡",
-  "algo": "Bidirectional BFS",
+  "title": "Bidirectional A* on SF: Real-Map Routing ⚡",
+  "description": "Watch Bidirectional A* meet in the middle—two synchronized A* searches shrink the search space fast on real street geometry. This reel visualizes how routing AI can compute optimal paths efficiently, inspired by autonomous vehicle routing and GPS.",
+  "ig_caption": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm — How autonomous vehicles and routing AI calculate optimal routes in milliseconds ⚡\n\nIn this visualization, Bidirectional A* runs TWO A* searches at once: one forward from the start node and one backward from the goal node. Instead of exploring the whole map, it progressively expands “frontiers” until the wavefronts intersect—then it reconstructs the optimal route.\n\nKey mechanics (the nerdy magic):\n• Heuristic guides both searches (f = g + h) to stay goal-directed\n• Frontiers expand more efficiently than classic single-direction A*\n• The meeting point drastically reduces explored nodes on large graphs\n\nTakeaway: Bidirectional A* often wins when the start/goal are far apart on dense road networks—faster planning, fewer expansions.\n\nDebate question: In your city, would bidirectional planning outperform classic A* on every route… or only long trips?\n\nLearn & build: https://kreggscode.com • Apps: https://kreggscode.com/apps/ • Follow: @kreggscode",
+  "fb_caption": "Bidirectional A* is a graph search that runs A* from both the start and the goal simultaneously, meeting in the middle to reduce explored nodes. Want to visualize and experiment with the algorithm on real map-style graphs? Explore: https://kreggscode.com and https://kreggscode.com/apps/",
+  "yt_description": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm — How autonomous vehicles and routing AI calculate optimal routes in milliseconds ⚡\n\nIn this Short, we visualize Bidirectional A* on a real-street-style graph (San Francisco SOMA). Two synchronized A* searches expand from start and goal until they intersect, then we reconstruct the optimal path—faster planning for autonomous vehicle routing and GPS-style navigation.\n\nTry it / learn more:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #pathfindingalgorithms #bidirectionalastar #autonomousvehicle #gps #kreggscode",
+  "threads_caption": "Bidirectional A* = 2 searches moving from start & goal at once—meeting in the middle to cut expansions fast ⚡ Try it: https://kreggscode.com",
+  "algo": "Bidirectional A*",
   "palette": "Hotrod",
-  "city": "New York (SoHo)",
-  "lat": 40.7233,
-  "lng": -73.9988,
+  "city": "San Francisco (SOMA)",
+  "lat": 37.7786,
+  "lng": -122.4058,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionalbfs",
-    "#graphoptimization",
-    "#meetinthemiddle",
-    "#codinginterviewprep"
+    "#bidirectionala",
+    "#algorithms",
+    "#coding",
+    "#artificialintelligence"
   ]
 }
