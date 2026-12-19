@@ -369,5 +369,6 @@
   "New York (SoHo)-DFS",
   "New York (SoHo)-Bidirectional BFS",
   "San Francisco (SOMA)-Bidirectional A*",
-  "Berlin (Mitte)-Bidirectional BFS"
+  "Berlin (Mitte)-Bidirectional BFS",
+  "San Francisco (SoMa)-DFS"
 ]
