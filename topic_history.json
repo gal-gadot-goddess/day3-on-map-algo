@@ -370,5 +370,6 @@
   "New York (SoHo)-Bidirectional BFS",
   "San Francisco (SOMA)-Bidirectional A*",
   "Berlin (Mitte)-Bidirectional BFS",
-  "San Francisco (SoMa)-DFS"
+  "San Francisco (SoMa)-DFS",
+  "Lisbon (Alfama)-Greedy Best-First"
 ]
