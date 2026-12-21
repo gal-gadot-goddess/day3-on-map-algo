@@ -373,5 +373,6 @@
   "San Francisco (SoMa)-DFS",
   "Lisbon (Alfama)-Greedy Best-First",
   "Porto (Ribeira)-Bidirectional Dijkstra",
-  "Portland (Pearl District)-Bidirectional A*"
+  "Portland (Pearl District)-Bidirectional A*",
+  "San Francisco (Mission District)-Greedy Best-First"
 ]
