@@ -1,20 +1,20 @@
 {
-  "title": "Greedy Best-First on San Francisco: Rush or Ruin? ⚡",
-  "description": "Watch Greedy Best-First Search sprint toward the goal using only a heuristic estimate. In this Mission District route demo, see why it often looks fast… until it gets trapped by misleading heuristics.",
-  "ig_caption": "Greedy Best-First Search vs A*: Pathfinding Comparison — Why Greedy Best-First Search rushes toward destinations and when it fails ⚡\n\nIn this real-map visualization of the Mission District, we run Greedy Best-First (algo: Greedy Best-First) on a graph where each node is a street intersection and each edge is a walkable segment.\n\nHere’s the key mechanics (the part that makes it “feel” reckless):\n• Greedy Best-First prioritizes the NEXT node with the smallest heuristic h(n) (usually estimated distance to the goal).\n• It ignores the path-so-far cost g(n), so it doesn’t fully evaluate whether the route is globally efficient.\n• Result: it can aggressively “look right” and still choose a dead-end corridor—especially when obstacles or one-way blocks create deceptive geometry.\n\nTakeaway: Greedy Best-First is heuristic pathfinding that can be blazing fast, but it’s not guaranteed to find the shortest path.\n\nDebate question: If your heuristic is slightly wrong, do you prefer fast-and-wrong (Greedy) or slower-and-correct (A*)?\n\nTry the interactive code + demos: https://kreggscode.com • https://kreggscode.com/apps/\nFollow for more AI/algorithms experiments: @kreggscode",
-  "fb_caption": "Greedy Best-First Search is a graph search strategy that expands the node that *looks closest* to the goal using a heuristic h(n)—but it may miss the optimal route. In this Mission District visualization, you’ll see how it rushes, then why it can fail when the heuristic misleads.\n\nExplore demos and tools: https://kreggscode.com and https://kreggscode.com/apps/",
-  "yt_description": "Greedy Best-First Search vs A*: Pathfinding Comparison — Why Greedy Best-First Search rushes toward destinations and when it fails ⚡\n\nIn this Short video, we visualize Greedy Best-First (a greedy heuristic pathfinding algorithm) on a real-world style street graph in San Francisco (Mission District). You’ll see the greedy vs a star behavior: Greedy uses only h(n) to pick the next move, often moving fast toward the goal—until obstacles reveal a misleading heuristic.\n\nSearch keywords: greedy best first search, heuristic pathfinding, greedy vs a star, artificial intelligence algorithms, AI pathfinding.\n\nUse the interactive builder here:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #GreedyBestFirst #Pathfinding #AStar #ArtificialIntelligence",
-  "threads_caption": "Greedy Best-First Search rushes using only h(n): smallest “distance-to-go” wins. Fast lookahead… but no g(n) cost = possible dead ends ⚡\nDebate: Greedy or A* for your bot?\nhttps://kreggscode.com",
-  "algo": "Greedy Best-First",
-  "palette": "Cyberpunk",
-  "city": "San Francisco (Mission District)",
-  "lat": 37.7599,
-  "lng": -122.4148,
+  "title": "Bidirectional A* on Singapore: Real-Route Routing ⚡",
+  "description": "Watch Bidirectional A* on a real street grid as it simultaneously grows paths from start and goal—cutting search work dramatically. In milliseconds, the visualization shows how two guided frontiers meet to produce an optimal route.",
+  "ig_caption": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm—How autonomous vehicle routing AI finds the best route in milliseconds ⚡\n\nIn this reel, Bidirectional A* runs two A* searches at once:\n1) Forward A* from your start, guided by heuristic distance (h) to the goal.\n2) Backward A* from the destination, guided by the same idea toward the start.\n\nEach side expands the most promising nodes first, so instead of exploring the whole area, the frontiers collide near the true shortest path. That “meet-in-the-middle” effect can slash the explored nodes compared to one-direction A*, especially on large map graphs.\n\nTakeaway: When you’re planning on huge road networks, bidirectional search can turn an expensive graph search into something fast enough for real-time routing.\n\nHot debate: Should autonomous vehicle route planning always go bidirectional—or does safety/constraints favor classic A* in some city scenarios?\n\nLearn more + code visualizations: https://kreggscode.com\nTry the apps: https://kreggscode.com/apps/\n\nFollow: @kreggscode",
+  "fb_caption": "Bidirectional A* is a graph search method that runs two guided searches—one from the start and one from the goal—until their frontiers meet. This can reduce explored nodes and speed up optimal routing, which is why it’s a great fit for ideas behind autonomous vehicle routing AI.\n\nExplore interactive learning: https://kreggscode.com\nTry related apps: https://kreggscode.com/apps/",
+  "yt_description": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm — How autonomous vehicle routing AI calculates optimal routes in milliseconds ⚡\n\nIn this Shorts video, we visualize Bidirectional A* on a real city street grid. Two A* searches run at the same time (from start and from goal), using heuristics to expand the most promising nodes—then they meet near the optimal path.\n\nSearch keywords: bidirectional a star, autonomous vehicle routing, pathfinding algorithms, how gps works.\n\nOfficial site: https://kreggscode.com\nApps: https://kreggscode.com/apps/\nInstagram: https://www.instagram.com/kreggscode/\n\n#Shorts #pathfinding #algorithms #AStar #BidirectionalAStar #kreggscode",
+  "threads_caption": "Bidirectional A*: start + goal search at once. Less explored graph work, faster optimal routing—exactly the vibe needed for autonomous vehicle routing AI. See the visual tools: https://kreggscode.com",
+  "algo": "Bidirectional A*",
+  "palette": "Hotrod",
+  "city": "Singapore (Marina Bay)",
+  "lat": 1.2836,
+  "lng": 103.8606,
   "hashtags": [
     "#kreggscode",
-    "#greedybestfirst",
-    "#algorithms",
-    "#coding",
-    "#artificialintelligence"
+    "#bidirectionala",
+    "#bidirectionalastar",
+    "#pathfindingalgorithms",
+    "#autonomousvehiclerouting"
   ]
 }

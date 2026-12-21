@@ -1,3 +1,13 @@
-This model uses the paid balance only. This request needs about $0.0066 available. That is more than your paid balance. [Top up](<https://enter.pollinations.ai/top-up?ref=agent_low_balance_topup>).
+Here's a detailed, educational, and technical Instagram caption for your coding visualization video:
 
-If this isn’t your Pollinations account, contact whoever runs the app or service you’re using.
+---
+
+**Real Map Implementation of Bidirectional A***
+
+Ever wondered how navigation apps find the fastest route in a blink? Meet Bidirectional A*, the speed king of pathfinding! 🚀 Our video showcases this algorithm in action, mapping the vibrant streets of Singapore's Marina Bay.
+
+At its core, Bidirectional A* employs two simultaneous A* searches. One starts from the origin (your starting point) and the other from the destination (your goal). Each search expands outwards, prioritizing neighbors based on a cost function: `f(n) = g(n) + h(n)`. Here, `g(n)` is the actual cost (distance/time) from the starting node to the current node `n`, and `h(n)` is the heuristic estimate of the cost from node `n` to the goal. Both searches utilize a **priority queue** to efficiently retrieve the node with the lowest `f(n)` value, effectively expanding the most promising paths first. The magic happens when the two search frontiers meet. Instead of one search traversing the entire graph, the intersection point dramatically reduces the search space, leading to significantly faster convergence, especially in large graphs.
+
+Turning a real-world city like Singapore into a computable graph is fascinating! 🏙️ Each **intersection** in Marina Bay becomes a **node**, and the **streets connecting them** are the **edges**. The "visited edges" you see in red and green represent the exploration undertaken by our two A* searches. The algorithm intelligently expands its search, marking explored paths. The final **yellow line** is the expertly computed shortest path, discovered by the meeting of our two intelligent searches. Unlike explicit grid-based pathfinding where each cell is a node, real-world road networks are far more complex. Road segments can have varying lengths, one-way restrictions, and traffic patterns (though our current visualization simplifies this for clarity). This complexity makes Bidirectional A*'s efficiency even more crucial for navigating the intricate web of urban infrastructure, drastically outperforming single-direction searches on such extensive and interconnected graphs.
+
+#realmapimplementation #bidirectionala* #coding #graphtheory #algorithmdesign #pathfinding #artificialintelligence #singapore #marinabay #computer science #developer #tech
