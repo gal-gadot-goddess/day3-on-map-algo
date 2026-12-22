@@ -377,5 +377,6 @@
   "San Francisco (Mission District)-Greedy Best-First",
   "Singapore (Marina Bay)-Bidirectional A*",
   "San Francisco (Mission District)-DFS",
-  "Chicago (Loop)-Bidirectional BFS"
+  "Chicago (Loop)-Bidirectional BFS",
+  "Lisbon (Alfama)-Bidirectional Dijkstra"
 ]
