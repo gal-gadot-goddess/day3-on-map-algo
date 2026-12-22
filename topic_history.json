@@ -376,5 +376,6 @@
   "Portland (Pearl District)-Bidirectional A*",
   "San Francisco (Mission District)-Greedy Best-First",
   "Singapore (Marina Bay)-Bidirectional A*",
-  "San Francisco (Mission District)-DFS"
+  "San Francisco (Mission District)-DFS",
+  "Chicago (Loop)-Bidirectional BFS"
 ]
