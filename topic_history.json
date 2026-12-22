@@ -375,5 +375,6 @@
   "Porto (Ribeira)-Bidirectional Dijkstra",
   "Portland (Pearl District)-Bidirectional A*",
   "San Francisco (Mission District)-Greedy Best-First",
-  "Singapore (Marina Bay)-Bidirectional A*"
+  "Singapore (Marina Bay)-Bidirectional A*",
+  "San Francisco (Mission District)-DFS"
 ]
