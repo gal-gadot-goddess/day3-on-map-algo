@@ -1,20 +1,20 @@
 {
-  "title": "Greedy Best-First on SF: Fast Rush ⚡ When It Fails",
-  "description": "Watch Greedy Best-First Search sprint toward the goal using only the heuristic—then see how it can get trapped by misleading shortcuts. This visualization contrasts its behavior against classic “smarter” search so you’ll know when the fast path is a mirage.",
-  "ig_caption": "Greedy Best-First Search vs A*: Pathfinding Comparison — Why Greedy Best-First Search rushes toward destinations and when it fails ⚡\n\nIn this SF Mission District map sim, the agent ranks frontier nodes ONLY by h(n) = estimated distance to the goal (no g(n) cost-so-far). That’s why it feels “brilliantly fast”: it keeps choosing the most goal-directed move. But when the heuristic is overconfident, it can follow a promising-looking alley into a dead-end and waste expansions.\n\nKey mechanics (what you’re seeing):\n• Greedy Best-First: priority = h(n) only → fastest-looking progress\n• Path reliability depends on heuristic quality → underestimation bias can mislead\n• Contrast idea: A* uses f(n)=g(n)+h(n) to balance “where you are” + “where you’re going”\n\nTakeaway: If your heuristic is accurate, greedy can be lightning-quick. If not, it may be fast… at finding the wrong route.\n\nDebate question: Would you rather optimize for speed (Greedy) or guaranteed optimality (A*) in real routing?\n\nTry the visual tools: https://kreggscode.com and explore apps at https://kreggscode.com/apps/\n\nFollow for more algorithm animations @kreggscode.",
-  "fb_caption": "Greedy Best-First Search is a graph-search strategy that prioritizes nodes using only the heuristic h(n) (estimated distance to the goal). It can look insanely efficient—until an inaccurate heuristic leads it into dead-ends or longer paths.\n\nWant to build and test these heuristics visually? Start here: https://kreggscode.com (and more tools at https://kreggscode.com/apps/).",
-  "yt_description": "Greedy Best-First Search vs A*: Pathfinding Comparison — Why Greedy Best-First Search rushes toward destinations and when it fails ⚡\n\nIn this real-world city pathfinding visualization (San Francisco Mission District), you’ll see how Greedy Best-First ranks frontier nodes using ONLY h(n) (heuristic pathfinding). That means the algorithm “looks” at the goal first, but it can be misled by misleading shortcuts—especially when the heuristic isn’t trustworthy.\n\nYou’ll learn:\n• Greedy Best-First Search mechanics (priority by h(n))\n• Why it can get trapped by bad heuristics\n• How greedy vs a star differs conceptually (A* balances g(n)+h(n))\n\nTry it / build it: https://kreggscode.com\nApps: https://kreggscode.com/apps/\nInstagram: https://www.instagram.com/kreggscode/\n\n#Shorts #greedybestfirstsearch #heuristicpathfinding #greedysvsaStar #artificialintelligencealgorithms #pathfinding",
-  "threads_caption": "Greedy Best-First Search rushes using only h(n) (goal distance). Fast when heuristics are right—dangerous when they lie. Want to test it on real maps? https://kreggscode.com",
-  "algo": "Greedy Best-First",
-  "palette": "Fire & Ice",
-  "city": "San Francisco (Mission District)",
-  "lat": 37.7599,
-  "lng": -122.4148,
+  "title": "Bidirectional BFS in Lisbon: Meet-in-the-Middle ⚡",
+  "description": "Watch two BFS wavefronts launch from opposite ends of a Lisbon route, expanding simultaneously until they meet. This “meeting in the middle” halves the explored space and speeds up pathfinding—perfect for graph optimization and coding interview prep.",
+  "ig_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡ How launching two simultaneous searches doubles graph traversal speed.\n\nOn this Lisbon (Alfama) map route, we run two BFS searches at once:\n1) Forward BFS from the start intersection.\n2) Backward BFS from the goal intersection.\n3) The instant the frontiers intersect, we stitch the path together.\n\nWhy it’s faster: instead of exploring outward from the start all the way to depth d, each search only goes to about d/2, so the visited nodes drop from ~b^d to ~2·b^(d/2) (for branching factor b). That’s the “graph optimization” win behind bidirectional bfs explained in one visualization.\n\nCoding interview takeaway: when the graph is unweighted and you know the destination, Bidirectional BFS can be the cleanest speed boost.\n\nDebate question: Would you ever use bidirectional BFS on a weighted graph—or should it be strictly BFS-only?\n\nLearn more (and practice implementations): https://kreggscode.com\nTry the apps & coding challenges: https://kreggscode.com/apps/\nFollow: https://www.instagram.com/kreggscode/",
+  "fb_caption": "Bidirectional BFS explained with a real city route: two BFS searches start at opposite ends, expand level-by-level, and stop the moment their frontiers meet. That meeting in the middle cuts the explored search space dramatically—great for coding interview prep and graph optimization.\n\nSee more: https://kreggscode.com\nPractice here: https://kreggscode.com/apps/",
+  "yt_description": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡ In this Lisbon (Alfama) pathfinding visualization, we run TWO simultaneous BFS searches—one from the start and one from the goal—until they intersect. This doubles effective speed by reducing explored nodes from ~b^d to ~2·b^(d/2).\n\nKeywords: bidirectional bfs explained, meeting in the middle, graph optimization, coding interview prep.\n\nOfficial links:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalBFS #GraphSearch #CodingInterviewPrep #Algorithms",
+  "threads_caption": "Bidirectional BFS = two frontiers, one meet-in-the-middle ⚡ Cut visited nodes from ~b^d to ~2·b^(d/2). Want the cleanest implementation + practice? https://kreggscode.com",
+  "algo": "Bidirectional BFS",
+  "palette": "Toxic Sludge",
+  "city": "Lisbon (Alfama)",
+  "lat": 38.7129,
+  "lng": -9.1332,
   "hashtags": [
     "#kreggscode",
-    "#greedybestfirst",
-    "#greedybestfirstsearch",
-    "#heuristicpathfinding",
-    "#greedyvsastar"
+    "#bidirectionalbfs",
+    "#graphs",
+    "#algorithms",
+    "#codinginterviewprep"
   ]
 }
