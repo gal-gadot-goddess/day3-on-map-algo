@@ -379,5 +379,6 @@
   "San Francisco (Mission District)-DFS",
   "Chicago (Loop)-Bidirectional BFS",
   "Lisbon (Alfama)-Bidirectional Dijkstra",
-  "San Francisco (SoMa)-Bidirectional Dijkstra"
+  "San Francisco (SoMa)-Bidirectional Dijkstra",
+  "San Francisco (Mission District)-Greedy Best-First"
 ]

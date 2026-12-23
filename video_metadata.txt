@@ -2,23 +2,10 @@ Here's a detailed, educational, and technical Instagram caption for your coding 
 
 ---
 
-**Real Map Implementation of Bidirectional Dijkstra 🚀**
+**Real Map Implementation of Greedy Best-First 🗺️🚗💨**
 
-Ever wondered how navigation apps find the quickest route? Meet Bidirectional Dijkstra, the ultimate optimizer for finding the shortest path in a graph. Unlike its unidirectional counterpart, Bidirectional Dijkstra executes *two* searches simultaneously: one starting from the source node and another from the destination node.
+Ever wondered how navigation apps might find a route? Let's dive into the **Greedy Best-First search algorithm**! Unlike algorithms that consider the entire path length or a combination of distance and path cost, Greedy Best-First prioritizes neighbors based SOLELY on their estimated distance to the target. Imagine a curious explorer who always points themselves directly towards their destination, taking the most promising step at each junction. Technically, this algorithm often uses a **priority queue** to manage the frontier of nodes to explore. Each node in the priority queue is ranked by a heuristic function (like the straight-line distance to the goal), ensuring that the node closest to the target is always expanded first. This makes it incredibly fast but, as you'll see, it can sometimes be a bit too eager, potentially missing a more optimal route!
 
-**How it works:**
-At each step, both the forward and backward searches prioritize exploring neighbors that are "closer" to their respective starting points. This prioritization is typically managed by a **Priority Queue**, which stores nodes along with their current shortest-path distances, ensuring we always expand from the most promising candidates. The searches continue, expanding outwards like ripples in a pond, until they meet. The "meeting point" signifies the intersection of the two search frontiers. The shortest path is then constructed by combining the path from the source to the meeting point and the path from the destination to the meeting point. This parallel exploration significantly reduces the search space compared to a single unidirectional search, especially in large graphs.
+Our visualizer transforms the vibrant streets of San Francisco's Mission District into a real-world graph. Each intersection is a **node**, and the streets connecting them are the **edges**. The red and green lines you see represent the **visited edges** as the algorithm explores potential paths. The bright yellow line is the **computed path** it ultimately finds. Implementing graph search on real-world road networks presents unique complexities compared to simple grids. Real roads have varying lengths, one-way restrictions, and turn penalties, making the edge weights and connectivity much more dynamic and intricate. This leads to significant differences in computational complexity and the potential for much more varied path outcomes than in a uniform grid.
 
-**Bringing SoMa to Life as a Graph:**
-This visualization showcases Bidirectional Dijkstra on a real-world map of San Francisco's SoMa district. We've transformed this urban landscape into a graph where:
-*   **Nodes (Vertices):** Represent street intersections.
-*   **Edges:** Represent the streets connecting these intersections.
-*   **Weights:** The edges are weighted by factors like distance and real-time traffic data (though for this demo, we're primarily focusing on distance for clarity).
-
-The **red and green lines** you see are the "visited edges" – the paths explored by our forward (green) and backward (red) Dijkstra searches, respectively. They illustrate how the algorithm efficiently prunes the search space by exploring from both ends. The **yellow line** is the magic! It represents the computed shortest path, identified once the two search frontiers successfully meet and the optimal route is determined.
-
-It's important to note that the complexity of real-world road networks, with their varying densities and potential for traffic, can present different challenges and efficiencies compared to idealized grid graphs. Bidirectional Dijkstra's advantage shines particularly in these complex, large-scale environments.
-
-#realmapimplementation #bidirectionaldijkstra #coding #algorithmdemo #graphtheory #maps #navigation #softwaredevelopment #cs #computer science #datastrctures #pathfinding #optimization #sanfrancisco #soma #tech
-
----
+#realmapimplementation #greedybestfirst #coding #graphtheory #algorithms #pathfinding #artificialintelligence #machinelearning #datascience #sanfrancisco #missiondistrict #tech #education #codingisfun #softwaredevelopment #computer science #visualizations
