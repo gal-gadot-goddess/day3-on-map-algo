@@ -378,5 +378,6 @@
   "Singapore (Marina Bay)-Bidirectional A*",
   "San Francisco (Mission District)-DFS",
   "Chicago (Loop)-Bidirectional BFS",
-  "Lisbon (Alfama)-Bidirectional Dijkstra"
+  "Lisbon (Alfama)-Bidirectional Dijkstra",
+  "San Francisco (SoMa)-Bidirectional Dijkstra"
 ]

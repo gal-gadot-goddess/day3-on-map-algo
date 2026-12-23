@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional Dijkstra in Lisbon: Faster Routes ⚡",
-  "description": "Watch Bidirectional Dijkstra shrink the search space by expanding from start and goal at the same time. This visualization shows how bidirectional exploration speeds up shortest path finding at scale.",
-  "ig_caption": "Bidirectional Dijkstra: How Modern Route Planners Scale — Inside high-scale navigation engines: Bidirectional Dijkstra visualised ⚡\n\nIn this Lisbon (Alfama) map grid, we run two simultaneous Dijkstra searches:\n1) Forward from the start node\n2) Backward from the destination node\n\nWhen the frontiers meet, we stitch the best partial distances into the shortest path—often exploring dramatically fewer nodes than classic one-way Dijkstra.\n\nKey idea (why it’s faster): bidirectional search balances work so you don’t expand the whole graph in every direction.\n\nTakeaway: If your route planner feels slow on dense road networks, consider bidirectional shortest-path strategies as a scaling lever.\n\nQuestion for the engineers: when would plain Dijkstra still beat Bidirectional Dijkstra in practice—graph structure, weights, or termination heuristics?\n\nTry the interactive/app version: https://kreggscode.com and https://kreggscode.com/apps/\nFollow for more algorithm visualizations: @kreggscode",
-  "fb_caption": "Graph search, but turbocharged: Bidirectional Dijkstra expands from both start and goal until the frontiers meet, producing the shortest path with fewer explored nodes—great for shortest path at scale.\n\nExplore more at https://kreggscode.com and try related tools at https://kreggscode.com/apps/.",
-  "yt_description": "Bidirectional Dijkstra: How Modern Route Planners Scale — Inside high-scale navigation engines: Bidirectional Dijkstra visualised ⚡\n\nIn this @kreggscode visualization from Lisbon (Alfama), we run Bidirectional Dijkstra to find the shortest path faster by searching from BOTH ends at once. You’ll see how the frontiers meet, how distances combine, and why this can be a strong route planning engine optimization for shortest path at scale.\n\nGet the interactive experiences: https://kreggscode.com | https://kreggscode.com/apps/\nMore updates: https://www.instagram.com/kreggscode/\n\nKeywords: bidirectional dijkstra algorithm, shortest path at scale, route planning engine, software engineering\n#Shorts #dijkstra #algorithms #graphsearch #pathfinding #kreggscode",
-  "threads_caption": "Bidirectional Dijkstra cuts work by expanding from start + goal until frontiers meet ⚡ Want the route-planner trick behind shortest path at scale? https://kreggscode.com",
+  "title": "Bidirectional Dijkstra in SF: Scale the Shortest Path ⚡",
+  "description": "Watch Bidirectional Dijkstra meet in the middle to cut search work while still guaranteeing the shortest path. This visualization shows how modern route planning engines scale when graphs get big and noisy.",
+  "ig_caption": "Bidirectional Dijkstra: How Modern Route Planners Scale — inside high-scale navigation engines ⚡ Can you spot where the two searches collide? \n\nIn this SoMa map viz, we run Dijkstra from BOTH the start and the goal. When the frontiers meet, we stitch the best partial paths into the optimal shortest route—same result, less exploration than single-direction search.\n\n🔧 What makes it fast at scale:\n• Two priority queues expand outward simultaneously\n• We stop early once the best “meeting” cost can’t be improved\n• Work shrinks from exploring the whole graph to exploring only the relevant region\n\n✅ Takeaway: Bidirectional Dijkstra is a go-to strategy when you need shortest paths but want to reduce explored states.\n\n🧠 Debate question: In real traffic routing with changing weights, would bidirectional search still dominate—or does dynamic reweighting push us toward alternatives?\n\nLearn the implementation + visual tools: https://kreggscode.com\nTry the apps here: https://kreggscode.com/apps/\nFollow for more algorithm breakdowns: @kreggscode",
+  "fb_caption": "Bidirectional Dijkstra is a graph search trick for shortest paths: run Dijkstra from the start and from the goal at the same time, then stop when the best meeting point is guaranteed optimal. In this SF (SoMa) visualization, you’ll see the two expanding frontiers collide to produce the shortest route faster.\n\nExplore more on https://kreggscode.com and try the interactive tools at https://kreggscode.com/apps/ (follow @kreggscode).",
+  "yt_description": "Bidirectional Dijkstra: How Modern Route Planners Scale — inside high-scale navigation engines ⚡\n\nIn this YouTube Shorts visualization from San Francisco (SoMa), you’ll see the Bidirectional Dijkstra algorithm find the shortest path by expanding from BOTH start and goal until the optimal meeting point is guaranteed. This is the core idea behind how route planning engines reduce work on large road graphs.\n\n🔎 Keywords: bidirectional dijkstra algorithm, shortest path at scale, route planning engine, software engineering\n\nTry the code + apps: https://kreggscode.com\nApps/visualizers: https://kreggscode.com/apps/\nIG: https://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalDijkstra #Algorithms #Pathfinding #SoftwareEngineering",
+  "threads_caption": "Bidirectional Dijkstra: search from start + goal, meet in the middle, and stop early with the optimal shortest path ⚡\n\nWant the visuals + code? https://kreggscode.com",
   "algo": "Bidirectional Dijkstra",
-  "palette": "Joker",
-  "city": "Lisbon (Alfama)",
-  "lat": 38.7136,
-  "lng": -9.1332,
+  "palette": "Hotrod",
+  "city": "San Francisco (SoMa)",
+  "lat": 37.7749,
+  "lng": -122.4194,
   "hashtags": [
     "#kreggscode",
     "#bidirectionaldijkstra",
-    "#algorithms",
-    "#coding",
-    "#artificialintelligence"
+    "#pathfinding",
+    "#shortestpath",
+    "#softwareengineering"
   ]
 }
