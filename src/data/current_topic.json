@@ -1,20 +1,20 @@
 {
-  "title": "DFS in Lisbon: Real Streets, Deep Backtracking ⚡",
-  "description": "Watch Depth-First Search (DFS) explore Lisbon’s Alfama street intersections like a real graph traversal. You’ll see how DFS plunges deep, backtracks, and still guarantees a full traversal order on connected maps.",
-  "ig_caption": "Depth First Search (DFS) Traversal on Real Street Maps ⚡ What happens when DFS explores real city intersections? In this Lisbon (Alfama) visualization, every street intersection is a node and each street segment is an edge—DFS dives using a LIFO stack, then backtracks when it hits dead ends. ✅ Technical takeaway: DFS builds a traversal path by marking visited nodes, recursively (or stack-based) prioritizing “go deeper first,” which makes it great for full graph exploration and cycle detection (think graph theory + LeetCode). Debate: should DFS prefer the nearest neighbor, or do you want deterministic ordering by edge labels? Try the interactive builds at https://kreggscode.com and experiment with map-to-graph apps at https://kreggscode.com/apps/ — follow @kreggscode for more DFS algorithm explained visuals.",
-  "fb_caption": "Depth First Search (DFS) on Real Street Maps is a classic graph traversal: it marks intersections as visited, then keeps going deeper before backtracking. Want to play with the mechanics and see DFS visualised on graphs? Explore https://kreggscode.com and the apps at https://kreggscode.com/apps/ (more at @kreggscode).",
-  "yt_description": "Depth First Search (DFS) Traversal on Real Street Maps ⚡ What happens when Depth-First Search explores real city street intersections? In this Lisbon (Alfama) visualization, we convert intersections to nodes and street segments to edges, then run DFS to see deep-first exploration + backtracking. Keywords: dfs algorithm explained, depth first search visualised, graph traversal, leetcode graph theory. \nRun/learn more at https://kreggscode.com and https://kreggscode.com/apps/ \nFollow @kreggscode: https://www.instagram.com/kreggscode/ \n#Shorts #DFS #GraphTheory #Algorithms #Pathfinding",
-  "threads_caption": "DFS on real city maps = plunge deep, then backtrack. That’s why it’s so useful for graph traversal + cycle detection. Want the visual + interactive? https://kreggscode.com",
-  "algo": "DFS",
-  "palette": "Fire & Ice",
-  "city": "Lisbon (Alfama)",
-  "lat": 38.7117,
-  "lng": -9.133,
+  "title": "Bidirectional Dijkstra in Amsterdam: Scale Routing ⚡",
+  "description": "Watch Bidirectional Dijkstra shrink search space by running two synchronized Dijkstras—one from the start and one from the goal—until they meet. On a real city-style grid, that “meet-in-the-middle” behavior is the difference between fast routing and brute-force search.",
+  "ig_caption": "Bidirectional Dijkstra: How Modern Route Planners Scale ⚡ Inside high-scale navigation engines—visualized as two expanding waves that meet in the middle. 🗺️\n\nHow it works (fast, but still optimal):\n1) Run Dijkstra forward from the start.\n2) Run Dijkstra backward from the goal.\n3) Stop when the best possible path is guaranteed (frontiers can’t beat the current best).\n4) Reconstruct the shortest path from the meeting point.\n\nWhy it scales: on large graphs, exploring from both ends often cuts the visited nodes dramatically vs a single-source run—same shortest-path guarantee, less work.\n\nTakeaway: if your route-planning graph is big, symmetry + early stopping is a performance superpower.\n\nDebate: Would you rather prioritize fewer expanded nodes (bidirectional) or simpler implementation + fewer moving parts (classic Dijkstra) for production route planning?\n\nExplore more at https://kreggscode.com and build it with tools at https://kreggscode.com/apps/ • Follow @kreggscode",
+  "fb_caption": "Bidirectional Dijkstra is a shortest-path search that runs two Dijkstras at once—one from the start and one from the goal—until their frontiers meet. This often reduces the number of visited nodes while still guaranteeing the optimal route. Learn more: https://kreggscode.com and explore apps/tools: https://kreggscode.com/apps/",
+  "yt_description": "Bidirectional Dijkstra: How Modern Route Planners Scale ⚡ Inside high-scale navigation engines: Bidirectional Dijkstra visualised on a city-style grid. In this Short, you’ll see two synchronized Dijkstra searches expand from start and goal until they meet—shrinking the search space while preserving the optimal shortest path.\n\nKeywords: bidirectional dijkstra algorithm, shortest path at scale, route planning engine, software engineering.\n\nTry/build with @kreggscode: https://kreggscode.com • Apps/tools: https://kreggscode.com/apps/ • Instagram: https://www.instagram.com/kreggscode/\n\n#Shorts #pathfinding #dijkstra #algorithms #computerscience #softwareengineering #bidirectionaldijkstra",
+  "threads_caption": "Bidirectional Dijkstra: run two Dijkstras from start+goal, stop early when the best path is guaranteed, then stitch the route. Same optimal answer—often far fewer nodes expanded. 🔥 https://kreggscode.com",
+  "algo": "Bidirectional Dijkstra",
+  "palette": "Joker",
+  "city": "Amsterdam (Centrum)",
+  "lat": 52.3727,
+  "lng": 4.8979,
   "hashtags": [
     "#kreggscode",
-    "#dfs",
-    "#algorithms",
-    "#coding",
-    "#artificialintelligence"
+    "#bidirectionaldijkstra",
+    "#pathfinding",
+    "#dijkstra",
+    "#softwareengineering"
   ]
 }

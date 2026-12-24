@@ -383,5 +383,6 @@
   "San Francisco (Mission District)-Greedy Best-First",
   "Lisbon (Alfama)-Bidirectional BFS",
   "San Francisco (SoMa)-Bidirectional A*",
-  "Lisbon (Alfama)-DFS"
+  "Lisbon (Alfama)-DFS",
+  "Amsterdam (Centrum)-Bidirectional Dijkstra"
 ]
