@@ -385,5 +385,6 @@
   "San Francisco (SoMa)-Bidirectional A*",
   "Lisbon (Alfama)-DFS",
   "Amsterdam (Centrum)-Bidirectional Dijkstra",
-  "Zurich (Kreis 1)-Bidirectional A*"
+  "Zurich (Kreis 1)-Bidirectional A*",
+  "Lisbon (Alfama)-Greedy Best-First"
 ]
