@@ -1,20 +1,20 @@
 {
-  "title": "Greedy Best-First in Lisbon: Fast… but Risky ⚡",
-  "description": "Watch Greedy Best-First drive through Alfama using only a heuristic to the goal—so it *looks* smart and moves fast. Then see the failure mode when the “closest-looking” route leads into dead-ends.",
-  "ig_caption": "Greedy Best-First Search vs A*: Pathfinding Comparison — Why Greedy Best-First rushes toward the goal and when it fails ⚡\n\nIn this Lisbon (Alfama) map run, the algorithm always expands the node with the lowest heuristic h(n) (distance-to-target). That means it *acts* like it’s minimizing the remaining distance—fast on screen, but not guaranteed to find the best route.\n\nHere’s the key behavior: \n✅ Greedy Best-First ranks by h(n) only (ignores actual cost so far g(n)) \n❌ It can be trapped by locally “promising” streets and detours, especially with obstacles, one-way-like constraints, or misleading heuristics.\n\nComparison takeaway:\n• greedy best first search = speed-first, path quality = “surprise me”\n• A* = balances g(n)+h(n) for optimality under typical conditions\n\nDebate question: Would you rather your routing be *instant* (Greedy) or *reliable* (A*)—even if it explores more?\n\nLearn + try it here: https://kreggscode.com and test visual apps at https://kreggscode.com/apps/ (and follow @kreggscode).",
-  "fb_caption": "Greedy Best-First Search is a graph search method that prioritizes nodes using only the heuristic h(n) (distance to the goal). In this Lisbon (Alfama) visualization, you’ll see why it often looks lightning-fast—and why it can still fail when the “closest” path leads into dead-ends. Try more algorithm visualizations at https://kreggscode.com and https://kreggscode.com/apps/.",
-  "yt_description": "Greedy Best-First Search vs A*: Pathfinding Comparison in Lisbon (Alfama) ⚡\n\nIn this Short, you’ll watch how greedy best first search expands nodes by heuristic pathfinding (h(n)) only—so it rushes toward the destination… until a misleading route causes a detour or dead-end.\n\nKeywords covered: greedy best first search, heuristic pathfinding, greedy vs a star, artificial intelligence algorithms.\n\nTry interactive visuals:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts\n#Pathfinding\n#AStar\n#GreedyBestFirst\n#ArtificialIntelligence",
-  "threads_caption": "Greedy Best-First feels magical in Lisbon… until the heuristic lies. It picks the lowest h(n) and ignores the real cost g(n), so dead-ends happen. Try it here: https://kreggscode.com",
-  "algo": "Greedy Best-First",
+  "title": "Bidirectional BFS in Chicago: Meet in the Middle ⚡",
+  "description": "Watch two BFS searches race from start and goal across Chicago’s grid, and stop the moment they meet. This is bidirectional BFS explained: meeting in the middle cuts the search space dramatically vs one-way BFS.",
+  "ig_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — How launching two simultaneous searches doubles graph traversal speed ⚡\n\nOn our Chicago (Loop) map, we don’t just flood outward from the start. We run BFS from BOTH ends: one queue expands from the start, the other expands from the goal. When the frontiers collide, we’ve effectively connected a shortest path without exploring every detour.\n\n⚙️ The mechanics (coding interview prep):\n• Build a graph model of the map (nodes = intersections, edges = roads).\n• BFS(start) expands level-by-level; BFS(goal) does the same simultaneously.\n• Track visited sets (or distance maps) for each direction.\n• If a node appears in both visited sets, we’ve met in the middle—stop early.\n\n✅ Why it’s fast:\nIf the shortest path length is d and the branching factor is b, classic BFS explores ~b^d nodes. Bidirectional BFS aims for ~b^(d/2) from each side → far fewer total expansions.\n\nTakeaway: If you can start a search from both ends, Bidirectional BFS is a powerful graph optimization strategy.\n\nHot debate: In real routing graphs, do you think bidirectional BFS always beats one-way BFS—or do overheads/graph structure sometimes erase the gains? \n\nGet the code + practice apps here:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/",
+  "fb_caption": "Bidirectional BFS explained in a real map visualization: instead of one expanding wavefront, we launch two BFS searches—one from the start and one from the goal—and stop the moment they meet. That “meeting in the middle” can slash the search space dramatically.\n\nLearn more (and practice): https://kreggscode.com | https://kreggscode.com/apps/",
+  "yt_description": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — How launching two simultaneous searches doubles graph traversal speed ⚡\n\nIn this Chicago (Loop) pathfinding visualization, we run Bidirectional BFS with two frontiers expanding level-by-level from start and goal. When the searches meet, we stop early and reconstruct the shortest path—classic graph optimization for coding interview prep.\n\nWhat you’ll learn:\n- bidirectional bfs explained (meeting in the middle)\n- visited sets/distances from both sides\n- why time can drop from ~b^d to ~b^(d/2) + overhead\n- how to code it cleanly for interview practice\n\nOfficial resources:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalBFS #GraphSearch #CodingInterviewPrep #Algorithms",
+  "threads_caption": "Bidirectional BFS = two BFS waves that meet in the middle ⚡. Same shortest-path goal, but far fewer node expansions than one-way BFS. Want the implementation + practice? https://kreggscode.com",
+  "algo": "Bidirectional BFS",
   "palette": "Hotrod",
-  "city": "Lisbon (Alfama)",
-  "lat": 38.7132,
-  "lng": -9.1332,
+  "city": "Chicago (Loop)",
+  "lat": 41.8837,
+  "lng": -87.6374,
   "hashtags": [
     "#kreggscode",
-    "#greedybestfirst",
-    "#astar",
-    "#pathfinding",
-    "#heuristic"
+    "#bidirectionalbfs",
+    "#algorithms",
+    "#coding",
+    "#artificialintelligence"
   ]
 }
