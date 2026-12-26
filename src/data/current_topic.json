@@ -1,20 +1,20 @@
 {
-  "title": "DFS on Lisbon Alfama: Real Streets Routing ⚡",
-  "description": "Watch Depth-First Search (DFS) dive street-by-street through real intersections, pushing deep along one path before backtracking. You’ll see exactly why DFS can feel “stubborn” on city graphs—and when that’s useful.",
-  "ig_caption": "Depth First Search (DFS) Traversal on Real Street Maps: what happens when DFS explores Lisbon’s Alfama intersections ⚡\n\nIn this visualization, every intersection is a node and every road segment is an edge. DFS doesn’t “look for the shortest route”—it keeps going as deep as possible using a stack (explicit stack or recursion), marking visited nodes to avoid loops.\n\n🔍 The mechanics (graph theory in action):\n• Build a graph from street intersections (nodes) + connectivity (edges)\n• Start at a chosen node and expand the most recently reached neighbor first\n• Keep a visited set to prevent revisiting\n• When a dead-end appears, DFS backtracks and tries the next neighbor\n\n✅ Takeaway: DFS is great for connectivity, path discovery, and deep exploration—but it won’t guarantee the shortest path unless the traversal order matches your goal.\n\n🤔 Debate question: If your goal is the fastest route across a city, should DFS be your go-to—or do you need BFS/A*?\n\nTry it + build your own visualizations:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\n\nFollow for more DFS + leetcode graph theory: @kreggscode",
-  "fb_caption": "Depth First Search (DFS) is a classic graph traversal: it dives deep into city intersections, backtracking when it hits dead ends. In real street maps, each intersection is a node and each road is an edge—DFS explores using a stack/recursion + a visited set.\n\nLearn more & try visual apps: https://kreggscode.com  |  https://kreggscode.com/apps/  |  @kreggscode",
-  "yt_description": "Depth First Search (DFS) Traversal on Real Street Maps ⚡ — Watch DFS explore real Lisbon Alfama intersections street-by-street.\n\nIn this Short, we model streets as a graph (nodes=intersections, edges=roads) and run DFS: go deep first, mark visited nodes, and backtrack at dead ends.\n\nSearch-optimized: dfs algorithm explained, depth first search visualised, graph traversal, leetcode graph theory, depth first search on graphs, street map routing.\n\nOfficial links:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #DFS #GraphTheory #Coding #Algorithms",
-  "threads_caption": "DFS on real street intersections: go deep first, backtrack later ⚡ In city graphs that can mean “not shortest—just thorough.” What would you use for fastest routing: DFS, BFS, or A*? https://kreggscode.com",
+  "title": "DFS on Lisbon: Real Streets Exploration ⚡",
+  "description": "Watch Depth-First Search (DFS) traverse a real city-style street graph—choosing one path deep before backtracking. You’ll see how DFS differs from shortest-path logic and why traversal order changes results.",
+  "ig_caption": "Depth First Search (DFS) Traversal on Real Street Maps ⚡ What happens when DFS explores city intersections without caring about distance? \n\nIn this DFS street-walk visualization, every intersection is a node and each road segment is an edge. DFS “dives” using a stack/recursion strategy: it marks a node as visited, keeps going to the next unvisited neighbor, then backtracks when it hits a dead end. \n\nTechnical breakdown (graph traversal mindset):\n1) Build an adjacency list from street connections\n2) Start at a chosen source intersection\n3) Visit neighbors in a fixed order (left/right/up/down, or whatever you sort)\n4) Backtrack only when no unvisited neighbors remain\n\n✅ Takeaway: DFS is great for exploring connectivity and structure, but it does NOT guarantee the shortest route—neighbor ordering can drastically change the path you observe. \n\nDebate question: If DFS can “get lost” deep first, should route planning ever use DFS—or is it strictly for search/structure tasks? \n\nTry the interactive tools at https://kreggscode.com and jump into apps here: https://kreggscode.com/apps/ \nFollow @kreggscode for more graph traversal visualizations.",
+  "fb_caption": "Depth First Search (DFS) is a graph traversal algorithm that explores one branch as deep as possible, then backtracks. In real city-style maps, that means DFS can “commit” to a street path until it hits a dead end—so traversal order matters. Learn more at https://kreggscode.com and explore apps at https://kreggscode.com/apps/.",
+  "yt_description": "Depth First Search (DFS) Traversal on Real Street Maps ⚡ What happens when Depth-First Search explores real city street intersections? \n\nIn this video, we visualize DFS on a city-intersection graph (nodes = intersections, edges = roads). You’ll see how the DFS stack/recursion dives deep, backtracks at dead ends, and why it’s not a shortest-path algorithm. Perfect for anyone searching: dfs algorithm explained, depth first search visualised, graph traversal, leetcode graph theory.\n\nOfficial links:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #DFS #GraphTraversal #Algorithms #LeetCode",
+  "threads_caption": "DFS on real street maps is pure “go deep, then backtrack” ⚡ Neighbor order changes the route you see. For interactive graph traversal practice: https://kreggscode.com",
   "algo": "DFS",
-  "palette": "Magma",
+  "palette": "Fire & Ice",
   "city": "Lisbon (Alfama)",
-  "lat": 38.7123,
-  "lng": -9.1333,
+  "lat": 38.7126,
+  "lng": -9.1296,
   "hashtags": [
     "#kreggscode",
     "#dfs",
-    "#graphtraversal",
-    "#algoexplained",
-    "#leetcode"
+    "#algorithms",
+    "#coding",
+    "#artificialintelligence"
   ]
 }
