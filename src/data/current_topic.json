@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional BFS in Chicago: Meet in the Middle ⚡",
-  "description": "Watch two BFS searches race from start and goal across Chicago’s grid, and stop the moment they meet. This is bidirectional BFS explained: meeting in the middle cuts the search space dramatically vs one-way BFS.",
-  "ig_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — How launching two simultaneous searches doubles graph traversal speed ⚡\n\nOn our Chicago (Loop) map, we don’t just flood outward from the start. We run BFS from BOTH ends: one queue expands from the start, the other expands from the goal. When the frontiers collide, we’ve effectively connected a shortest path without exploring every detour.\n\n⚙️ The mechanics (coding interview prep):\n• Build a graph model of the map (nodes = intersections, edges = roads).\n• BFS(start) expands level-by-level; BFS(goal) does the same simultaneously.\n• Track visited sets (or distance maps) for each direction.\n• If a node appears in both visited sets, we’ve met in the middle—stop early.\n\n✅ Why it’s fast:\nIf the shortest path length is d and the branching factor is b, classic BFS explores ~b^d nodes. Bidirectional BFS aims for ~b^(d/2) from each side → far fewer total expansions.\n\nTakeaway: If you can start a search from both ends, Bidirectional BFS is a powerful graph optimization strategy.\n\nHot debate: In real routing graphs, do you think bidirectional BFS always beats one-way BFS—or do overheads/graph structure sometimes erase the gains? \n\nGet the code + practice apps here:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/",
-  "fb_caption": "Bidirectional BFS explained in a real map visualization: instead of one expanding wavefront, we launch two BFS searches—one from the start and one from the goal—and stop the moment they meet. That “meeting in the middle” can slash the search space dramatically.\n\nLearn more (and practice): https://kreggscode.com | https://kreggscode.com/apps/",
-  "yt_description": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — How launching two simultaneous searches doubles graph traversal speed ⚡\n\nIn this Chicago (Loop) pathfinding visualization, we run Bidirectional BFS with two frontiers expanding level-by-level from start and goal. When the searches meet, we stop early and reconstruct the shortest path—classic graph optimization for coding interview prep.\n\nWhat you’ll learn:\n- bidirectional bfs explained (meeting in the middle)\n- visited sets/distances from both sides\n- why time can drop from ~b^d to ~b^(d/2) + overhead\n- how to code it cleanly for interview practice\n\nOfficial resources:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalBFS #GraphSearch #CodingInterviewPrep #Algorithms",
-  "threads_caption": "Bidirectional BFS = two BFS waves that meet in the middle ⚡. Same shortest-path goal, but far fewer node expansions than one-way BFS. Want the implementation + practice? https://kreggscode.com",
-  "algo": "Bidirectional BFS",
-  "palette": "Hotrod",
-  "city": "Chicago (Loop)",
-  "lat": 41.8837,
-  "lng": -87.6374,
+  "title": "DFS on Lisbon Alfama: Real Streets Routing ⚡",
+  "description": "Watch Depth-First Search (DFS) dive street-by-street through real intersections, pushing deep along one path before backtracking. You’ll see exactly why DFS can feel “stubborn” on city graphs—and when that’s useful.",
+  "ig_caption": "Depth First Search (DFS) Traversal on Real Street Maps: what happens when DFS explores Lisbon’s Alfama intersections ⚡\n\nIn this visualization, every intersection is a node and every road segment is an edge. DFS doesn’t “look for the shortest route”—it keeps going as deep as possible using a stack (explicit stack or recursion), marking visited nodes to avoid loops.\n\n🔍 The mechanics (graph theory in action):\n• Build a graph from street intersections (nodes) + connectivity (edges)\n• Start at a chosen node and expand the most recently reached neighbor first\n• Keep a visited set to prevent revisiting\n• When a dead-end appears, DFS backtracks and tries the next neighbor\n\n✅ Takeaway: DFS is great for connectivity, path discovery, and deep exploration—but it won’t guarantee the shortest path unless the traversal order matches your goal.\n\n🤔 Debate question: If your goal is the fastest route across a city, should DFS be your go-to—or do you need BFS/A*?\n\nTry it + build your own visualizations:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\n\nFollow for more DFS + leetcode graph theory: @kreggscode",
+  "fb_caption": "Depth First Search (DFS) is a classic graph traversal: it dives deep into city intersections, backtracking when it hits dead ends. In real street maps, each intersection is a node and each road is an edge—DFS explores using a stack/recursion + a visited set.\n\nLearn more & try visual apps: https://kreggscode.com  |  https://kreggscode.com/apps/  |  @kreggscode",
+  "yt_description": "Depth First Search (DFS) Traversal on Real Street Maps ⚡ — Watch DFS explore real Lisbon Alfama intersections street-by-street.\n\nIn this Short, we model streets as a graph (nodes=intersections, edges=roads) and run DFS: go deep first, mark visited nodes, and backtrack at dead ends.\n\nSearch-optimized: dfs algorithm explained, depth first search visualised, graph traversal, leetcode graph theory, depth first search on graphs, street map routing.\n\nOfficial links:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #DFS #GraphTheory #Coding #Algorithms",
+  "threads_caption": "DFS on real street intersections: go deep first, backtrack later ⚡ In city graphs that can mean “not shortest—just thorough.” What would you use for fastest routing: DFS, BFS, or A*? https://kreggscode.com",
+  "algo": "DFS",
+  "palette": "Magma",
+  "city": "Lisbon (Alfama)",
+  "lat": 38.7123,
+  "lng": -9.1333,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionalbfs",
-    "#algorithms",
-    "#coding",
-    "#artificialintelligence"
+    "#dfs",
+    "#graphtraversal",
+    "#algoexplained",
+    "#leetcode"
   ]
 }

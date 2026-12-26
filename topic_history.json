@@ -387,5 +387,6 @@
   "Amsterdam (Centrum)-Bidirectional Dijkstra",
   "Zurich (Kreis 1)-Bidirectional A*",
   "Lisbon (Alfama)-Greedy Best-First",
-  "Chicago (Loop)-Bidirectional BFS"
+  "Chicago (Loop)-Bidirectional BFS",
+  "Lisbon (Alfama)-DFS"
 ]
