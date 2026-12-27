@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional BFS in San Francisco: Meet in the Middle ⚡",
-  "description": "Picture routing across SoMa where two frontiers expand at once—one from the start, one from the goal. Bidirectional BFS stops the moment they meet, drastically cutting the explored search space.",
-  "ig_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half—watch two BFS waves collide ⚡\n\nIn this SoMa map demo, you don’t explore from just one side. You run BFS from the start AND the destination simultaneously, expanding by layers until the frontiers meet.\n\nDeep technical breakdown (why it’s faster):\n• Classic BFS explores outward and can blow up to exploring ~b^d nodes (b = branching factor, d = distance).\n• Bidirectional BFS reduces work to roughly O(b^(d/2)) + O(b^(d/2)) because each search only goes half the depth.\n• The “meeting” step is where the path is reconstructed by joining the parent pointers from both searches.\n\nTakeaway: If your graph is unweighted and you’re searching for the shortest path, Bidirectional BFS is a powerful graph optimization—especially on large graphs where d is big.\n\nDebate question: In what cases would Bidirectional BFS NOT be worth it (e.g., uneven graphs, expensive bookkeeping, or directed constraints)?\n\nLearn + code along: https://kreggscode.com and apps/visuals at https://kreggscode.com/apps/ — and follow @kreggscode for more coding interview prep.",
-  "fb_caption": "Bidirectional BFS is a shortest-path hack for unweighted graphs: launch BFS from both the start and the goal, then stop as soon as the searches meet. This “meeting in the middle” cuts the search space dramatically and speeds up traversal.\n\nTry the visualization + practice apps: https://kreggscode.com (learn) and https://kreggscode.com/apps/ (build your skills).",
-  "yt_description": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡ Real map routing in San Francisco (SoMa)!\n\nIn this Short, you’ll see two simultaneous BFS searches expand layer-by-layer—one from the start node and one from the goal node—then reconstruct the shortest path the moment the frontiers meet.\n\nSearch terms: bidirectional bfs explained, meeting in the middle, graph optimization, coding interview prep, shortest path in unweighted graphs.\n\nOfficial resources:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalBFS #GraphAlgorithms #CodingInterviewPrep #DSA",
-  "threads_caption": "Bidirectional BFS = 2 searches, 1 meeting point. Expanding from both start + goal roughly halves the depth each side explores, slashing the search space ⚡\n\nCode + visuals: https://kreggscode.com",
-  "algo": "Bidirectional BFS",
-  "palette": "Fire & Ice",
-  "city": "San Francisco (SoMa)",
-  "lat": 37.7751,
-  "lng": -122.4193,
+  "title": "Greedy Best-First on SF: Fast… until it fails ⚡",
+  "description": "Watch Greedy Best-First rush toward the goal using only a heuristic (distance-to-target) on a real city-style grid. Then see exactly why it can get trapped or take longer routes compared to Greedy vs A* style thinking.",
+  "ig_caption": "Greedy Best-First Search vs A*: Pathfinding Comparison ⚡ Why does Greedy rush to the goal—and when does it fail?\n\nIn this SF (Mission) map, Greedy Best-First picks the *next node with the lowest h(n)* (heuristic distance to the destination). No “cost so far” g(n) is considered—so it’s lightning-fast on open paths… but it can repeatedly choose a tempting shortcut that leads into a dead-end.\n\n✅ How it behaves (graph search lens):\n• Priority = h(n) only\n• Looks goalward every step\n• Can ignore walls/terrain costs and backtracking needs\n\nCompare it mentally to A* (the “greedy vs a star” showdown): A* uses f(n)=g(n)+h(n), so it balances “how far I’ve traveled” + “how far to go.” That’s why A* often avoids the classic Greedy traps.\n\nTakeaway: Greedy Best-First is a heuristic pathfinding sprint—great for speed when heuristics are helpful, risky when the map has deceptive shortcuts.\n\nDebate question: If your heuristic is slightly wrong, would you still choose Greedy Best-First for navigation? 👀\n\nLearn + build here: https://kreggscode.com and try the app: https://kreggscode.com/apps/ (more AI algorithms + visualizations by @kreggscode).",
+  "fb_caption": "Greedy Best-First is a heuristic-driven graph search that always expands the node that *looks closest to the goal* (lowest h(n)). It can be incredibly fast, but it may fail when the map offers “too-good-to-be-true” shortcuts.\n\nWant to visualize and compare algorithms? https://kreggscode.com • https://kreggscode.com/apps/ • Follow @kreggscode.",
+  "yt_description": "Greedy Best-First Search vs A*: Pathfinding Comparison ⚡ Why Greedy Best-First rushes toward destinations—and when it fails.\n\nIn this Short, we visualize heuristic pathfinding on a real-world-style grid in San Francisco (Mission District): the algorithm always chooses the next node with the smallest h(n) (distance-to-target). No g(n) cost-so-far is included—so Greedy can get trapped in dead-ends, unlike A* (greedy vs a star).\n\nTry it + learn more:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#GreedyBestFirst #Pathfinding #HeuristicPathfinding #ArtificialIntelligenceAlgorithms #Shorts",
+  "threads_caption": "Greedy Best-First chooses the next step by *lowest h(n)* only—so it often “feels” brilliant… until a dead-end appears. Want interactive visuals? https://kreggscode.com #kreggscode",
+  "algo": "Greedy Best-First",
+  "palette": "Toxic Sludge",
+  "city": "San Francisco (Mission District)",
+  "lat": 37.7599,
+  "lng": -122.4148,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionalbfs",
-    "#algorithms",
-    "#coding",
-    "#artificialintelligence"
+    "#greedybestfirst",
+    "#pathfinding",
+    "#heuristicpathfinding",
+    "#artificialintelligencealgorithms"
   ]
 }
