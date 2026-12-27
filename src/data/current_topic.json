@@ -1,20 +1,20 @@
 {
-  "title": "Greedy Best-First on SF: Fast… until it fails ⚡",
-  "description": "Watch Greedy Best-First rush toward the goal using only a heuristic (distance-to-target) on a real city-style grid. Then see exactly why it can get trapped or take longer routes compared to Greedy vs A* style thinking.",
-  "ig_caption": "Greedy Best-First Search vs A*: Pathfinding Comparison ⚡ Why does Greedy rush to the goal—and when does it fail?\n\nIn this SF (Mission) map, Greedy Best-First picks the *next node with the lowest h(n)* (heuristic distance to the destination). No “cost so far” g(n) is considered—so it’s lightning-fast on open paths… but it can repeatedly choose a tempting shortcut that leads into a dead-end.\n\n✅ How it behaves (graph search lens):\n• Priority = h(n) only\n• Looks goalward every step\n• Can ignore walls/terrain costs and backtracking needs\n\nCompare it mentally to A* (the “greedy vs a star” showdown): A* uses f(n)=g(n)+h(n), so it balances “how far I’ve traveled” + “how far to go.” That’s why A* often avoids the classic Greedy traps.\n\nTakeaway: Greedy Best-First is a heuristic pathfinding sprint—great for speed when heuristics are helpful, risky when the map has deceptive shortcuts.\n\nDebate question: If your heuristic is slightly wrong, would you still choose Greedy Best-First for navigation? 👀\n\nLearn + build here: https://kreggscode.com and try the app: https://kreggscode.com/apps/ (more AI algorithms + visualizations by @kreggscode).",
-  "fb_caption": "Greedy Best-First is a heuristic-driven graph search that always expands the node that *looks closest to the goal* (lowest h(n)). It can be incredibly fast, but it may fail when the map offers “too-good-to-be-true” shortcuts.\n\nWant to visualize and compare algorithms? https://kreggscode.com • https://kreggscode.com/apps/ • Follow @kreggscode.",
-  "yt_description": "Greedy Best-First Search vs A*: Pathfinding Comparison ⚡ Why Greedy Best-First rushes toward destinations—and when it fails.\n\nIn this Short, we visualize heuristic pathfinding on a real-world-style grid in San Francisco (Mission District): the algorithm always chooses the next node with the smallest h(n) (distance-to-target). No g(n) cost-so-far is included—so Greedy can get trapped in dead-ends, unlike A* (greedy vs a star).\n\nTry it + learn more:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#GreedyBestFirst #Pathfinding #HeuristicPathfinding #ArtificialIntelligenceAlgorithms #Shorts",
-  "threads_caption": "Greedy Best-First chooses the next step by *lowest h(n)* only—so it often “feels” brilliant… until a dead-end appears. Want interactive visuals? https://kreggscode.com #kreggscode",
-  "algo": "Greedy Best-First",
+  "title": "Bidirectional Dijkstra in Tokyo: Map Routing ⚡",
+  "description": "Watch Bidirectional Dijkstra split the search into two waves—one from start, one from goal—so the route converges faster. This is how modern route planning engines shrink explored area while preserving shortest-path correctness.",
+  "ig_caption": "Bidirectional Dijkstra: How Modern Route Planners Scale — inside high-scale navigation engines, bidirectional search makes the map feel “instant” ⚡\n\nHere’s what you’re seeing in the visualization:\n• Two frontiers expand at the same time (from Start and from Goal)\n• Each side uses Dijkstra priorities (lowest tentative distance first)\n• When the waves meet, we stitch together the shortest path\n\nWhy it scales: compared to one-direction Dijkstra, you explore far fewer nodes in large graphs—same optimal answer, less work.\n\nTakeaway: **Stop searching only outward—search from both ends and let the meeting point do the heavy lifting.**\n\nDebate question: If you had to pick one for production—fewer expanded nodes (bidirectional) or simpler implementation (classic Dijkstra)—what would you ship and why?\n\nExplore the full build + interactive demos:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\n\nFollow for more algorithm visualizations: @kreggscode",
+  "fb_caption": "Graph search, but smarter: Bidirectional Dijkstra expands from both the start and the goal, reducing the explored area while still guaranteeing the shortest path. Want to build your own route-planning engine visuals? Visit https://kreggscode.com and https://kreggscode.com/apps/ for tools and demos.",
+  "yt_description": "Bidirectional Dijkstra: How Modern Route Planners Scale — Inside high-scale navigation engines: Bidirectional Dijkstra visualised ⚡\n\nIn this Tokyo (Shinjuku) pathfinding reel, you’ll see two Dijkstra searches run simultaneously from Start and Goal, then converge to produce the shortest path with fewer node expansions.\n\nKeywords: bidirectional dijkstra algorithm, shortest path at scale, route planning engine, software engineering\n\nTry more interactive visualizations:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalDijkstra #Pathfinding #Algorithms #RoutePlanning",
+  "threads_caption": "Bidirectional Dijkstra = two Dijkstra waves (start + goal) until they meet. Same shortest-path guarantee, way fewer nodes explored. Want the interactive demo? https://kreggscode.com #kreggscode",
+  "algo": "Bidirectional Dijkstra",
   "palette": "Toxic Sludge",
-  "city": "San Francisco (Mission District)",
-  "lat": 37.7599,
-  "lng": -122.4148,
+  "city": "Tokyo (Shinjuku)",
+  "lat": 35.6938,
+  "lng": 139.7034,
   "hashtags": [
     "#kreggscode",
-    "#greedybestfirst",
+    "#bidirectionaldijkstra",
     "#pathfinding",
-    "#heuristicpathfinding",
-    "#artificialintelligencealgorithms"
+    "#shortestpath",
+    "#routeplanning"
   ]
 }

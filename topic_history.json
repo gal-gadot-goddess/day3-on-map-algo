@@ -391,5 +391,6 @@
   "Lisbon (Alfama)-DFS",
   "Lisbon (Alfama)-DFS",
   "San Francisco (SoMa)-Bidirectional BFS",
-  "San Francisco (Mission District)-Greedy Best-First"
+  "San Francisco (Mission District)-Greedy Best-First",
+  "Tokyo (Shinjuku)-Bidirectional Dijkstra"
 ]
