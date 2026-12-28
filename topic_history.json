@@ -393,5 +393,6 @@
   "San Francisco (SoMa)-Bidirectional BFS",
   "San Francisco (Mission District)-Greedy Best-First",
   "Tokyo (Shinjuku)-Bidirectional Dijkstra",
-  "Barcelona (Eixample)-Bidirectional A*"
+  "Barcelona (Eixample)-Bidirectional A*",
+  "Rome (Centro Storico)-Bidirectional A*"
 ]
