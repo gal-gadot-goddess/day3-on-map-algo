@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional A* in Rome: Real-Map Routing ⚡",
-  "description": "Watch Bidirectional A* slice search time by growing paths from both start and goal until they meet—like routing AI for autonomous vehicles. This reel visualizes the graph search mechanics behind “GPS in milliseconds.”",
-  "ig_caption": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm ⚡—How autonomous vehicles and routing AI calculate optimal routes in milliseconds?\n\nIn this Rome (Centro Storico) visualization, we run Bidirectional A* from BOTH ends:\n1) Start-side A* expands nodes using cost-so-far + heuristic (forward search).\n2) Goal-side A* expands using cost-to-go + the same idea (reverse search).\n3) When the frontiers meet, we stitch the best partial paths into the optimal route.\n\nWhy it’s fast: bidirectional search reduces the search “diameter,” often cutting expansions versus one-way A*—especially on large real road graphs.\n\nTakeaway: If your heuristic is consistent and you stop when the best cross-frontier path is guaranteed, you get optimal routes faster.\n\nDebate question: Should real-time routing prioritize *provable optimality* (harder) or *ultra-fast good-enough* routes during traffic spikes?\n\nExplore more: https://kreggscode.com and try the tools here: https://kreggscode.com/apps/ (follow @kreggscode for more pathfinding builds).\n\n",
-  "fb_caption": "Graph search, but smarter: Bidirectional A* expands from the start AND the goal, so the search space shrinks and optimal routing is found sooner. Want to build or simulate routing like autonomous vehicle planners? Learn more at https://kreggscode.com and explore apps at https://kreggscode.com/apps/.",
-  "yt_description": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm ⚡—How autonomous vehicle routing AI finds optimal paths in milliseconds.\n\nIn this #Shorts visualization, we plot Bidirectional A* on a real city graph (Rome Centro Storico) and watch two A* searches move toward each other until their frontiers meet—then we stitch the optimal route.\n\nKeywords: bidirectional a star, autonomous vehicle routing, pathfinding algorithms, how gps works\n\nTry the interactive tools: https://kreggscode.com and https://kreggscode.com/apps/\nFollow: https://www.instagram.com/kreggscode/ (and @kreggscode)\n\n#Shorts #pathfinding #astar #algorithms #kreggscode",
-  "threads_caption": "Bidirectional A* = two A* searches (start + goal) that meet in the middle ⚡ Often fewer node expansions than classic A*. Want to visualize routing AI on real maps? https://kreggscode.com",
-  "algo": "Bidirectional A*",
-  "palette": "Fire & Ice",
-  "city": "Rome (Centro Storico)",
-  "lat": 41.9028,
-  "lng": 12.4964,
+  "title": "DFS on NYC Streets: Real Intersections ⚡",
+  "description": "Watch Depth-First Search (DFS) dive through real street intersections in SoHo, choosing the next path like a stack-driven explorer. You’ll see how DFS forms a traversal route (not shortest path) and why it can “get lost” before backtracking.",
+  "ig_caption": "Depth First Search (DFS) Traversal on Real Street Maps — what happens when DFS hits NYC intersections ⚡ In this SoHo visualization, DFS treats the city as a graph: intersections = nodes, streets = edges, then uses a LIFO stack to go as deep as possible before backtracking. Notice the traversal order: it’s not shortest-path—it’s “first deep route wins,” which is why DFS can explore far branches early (classic graph traversal behavior you’ll recognize in dfs algorithm explained breakdowns and leetcode graph theory). \n\nTakeaway: DFS builds depth-wise exploration using recursion/stack + a visited set to avoid cycles.\n\nDebate question: Should real navigation prioritize “deep exploration” (DFS) or “shortest distance” (BFS/Dijkstra) when streets get dense? \n\nTry it yourself: https://kreggscode.com and explore the apps: https://kreggscode.com/apps/ — follow @kreggscode for more depth first search visualised content.",
+  "fb_caption": "Depth First Search (DFS) Traversal on Real Street Maps: what happens when a graph search explores NYC intersections in depth-first order? In this SoHo walkthrough, DFS goes deep using a stack (or recursion) and backtracks when it hits dead ends, with a visited set to prevent cycles.\n\nLearn more at https://kreggscode.com and try related tools at https://kreggscode.com/apps/ (follow @kreggscode).",
+  "yt_description": "Depth First Search (DFS) Traversal on Real Street Maps — what happens when DFS explores real city street intersections ⚡\n\nIn this NYC (SoHo) visualization, we model streets as a graph (nodes=intersections, edges=streets) and run DFS to show depth-first traversal order in action. You’ll see why DFS is great for exploring connectivity, but it does NOT guarantee the shortest route—backtracking reveals the full traversal path.\n\nKeywords: dfs algorithm explained, depth first search visualised, graph traversal, leetcode graph theory.\n\nExplore/try apps: https://kreggscode.com/apps/ \nOfficial site: https://kreggscode.com \nIG: https://www.instagram.com/kreggscode/\n\n#Shorts #DFS #GraphTheory #Algorithms #kreggscode",
+  "threads_caption": "Depth First Search (DFS) Traversal on Real Street Maps: DFS goes deep first, then backtracks. Great for exploring connectivity, but not guaranteed shortest. See the SoHo visualization + tools: https://kreggscode.com",
+  "algo": "DFS",
+  "palette": "Hotrod",
+  "city": "New York City (SoHo)",
+  "lat": 40.7233,
+  "lng": -74.003,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionala",
-    "#bidirectionalastar",
-    "#pathfindingalgorithms",
-    "#autonomousvehiclerouting"
+    "#dfs",
+    "#graphtraversal",
+    "#leetocodegraph",
+    "#shorts"
   ]
 }
