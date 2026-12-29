@@ -395,5 +395,6 @@
   "Tokyo (Shinjuku)-Bidirectional Dijkstra",
   "Barcelona (Eixample)-Bidirectional A*",
   "Rome (Centro Storico)-Bidirectional A*",
-  "New York City (SoHo)-DFS"
+  "New York City (SoHo)-DFS",
+  "London (Soho)-Bidirectional BFS"
 ]
