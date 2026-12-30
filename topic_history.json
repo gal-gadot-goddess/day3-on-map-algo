@@ -397,5 +397,6 @@
   "Rome (Centro Storico)-Bidirectional A*",
   "New York City (SoHo)-DFS",
   "London (Soho)-Bidirectional BFS",
-  "San Francisco (SOMA)-Greedy Best-First"
+  "San Francisco (SOMA)-Greedy Best-First",
+  "Chicago (Loop)-Bidirectional Dijkstra"
 ]
