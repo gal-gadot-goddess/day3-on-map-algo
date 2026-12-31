@@ -400,5 +400,6 @@
   "San Francisco (SOMA)-Greedy Best-First",
   "Chicago (Loop)-Bidirectional Dijkstra",
   "Lisbon (Alfama)-Bidirectional BFS",
-  "Singapore (Marina Bay)-Bidirectional A*"
+  "Singapore (Marina Bay)-Bidirectional A*",
+  "Singapore (Downtown Core)-Bidirectional Dijkstra"
 ]

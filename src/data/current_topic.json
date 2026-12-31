@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional A* in Singapore: Routing in ⚡ Milliseconds",
-  "description": "Watch Bidirectional A* race from start and goal at the same time on a real-map road grid, meeting in the middle to cut search work. This is the same idea behind fast autonomous vehicle routing: converge quickly, then stitch the best path.",
-  "ig_caption": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm — how autonomous vehicles and routing AI calculate optimal routes in milliseconds ⚡\n\nHere’s the magic: Bidirectional A* runs two A* searches simultaneously—one forward from the start and one backward from the goal—using consistent heuristics. Instead of exploring a huge region from one side, the frontiers expand until they intersect, then we combine the partial routes into the optimal path.\n\nWhy it’s faster on real maps:\n• Two smaller searches replace one giant search\n• The meeting point reduces expansions while still preserving optimality (with proper heuristic consistency)\n• Perfect for “find the best route NOW” scenarios like GPS re-routing\n\nTakeaway: Bidirectional A* is a “meet-in-the-middle” upgrade to classic A*, letting routing AI converge faster under time pressure.\n\nDebate question: Should autonomous routing prioritize absolute optimality, or near-optimal routes that arrive even faster?\n\nTry the interactive visualizations at https://kreggscode.com and build/deploy with apps here: https://kreggscode.com/apps/\n\nFollow for more algorithm reels on @kreggscode.",
-  "fb_caption": "Bidirectional A* is a graph search strategy that runs A* from both the start and the goal at the same time, meeting in the middle to reduce explored nodes—great for fast pathfinding on real maps. See more at https://kreggscode.com and explore related tools at https://kreggscode.com/apps/ (follow @kreggscode).",
-  "yt_description": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm — how autonomous vehicle routing AI calculate optimal routes in milliseconds ⚡\n\nIn this Short, we visualize Bidirectional A* on a real-map style road grid (start + goal search frontiers expand until they meet). You’ll see how bidirectional search reduces expansions versus classic A*, then stitches the optimal path.\n\nSearch terms: bidirectional a star, autonomous vehicle routing, pathfinding algorithms, how gps works.\n\nOfficial links:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #Pathfinding #AStar #BidirectionalAStar #AutonomousVehicles #GPS",
-  "threads_caption": "Bidirectional A*: two A* searches—start + goal—until they meet. Faster routing by shrinking the search space, not by “guessing.” Try it: https://kreggscode.com (apps: https://kregggscode.com/apps/)—what would you optimize: speed or absolute optimality?",
-  "algo": "Bidirectional A*",
-  "palette": "Cyberpunk",
-  "city": "Singapore (Marina Bay)",
-  "lat": 1.2834,
-  "lng": 103.8607,
+  "title": "Bidirectional Dijkstra in Singapore: Route-Scale ⚡",
+  "description": "Watch Bidirectional Dijkstra slice the search space by running two Dijkstra frontiers—one from start, one from goal—until they meet. This visualization shows why route planning engines can scale faster on dense city graphs without sacrificing shortest-path correctness.",
+  "ig_caption": "Bidirectional Dijkstra: How Modern Route Planners Scale — Inside high-scale navigation engines: visualised ⚡\n\nEver wonder why the “fastest route” isn’t found by brute-force expanding every street? Bidirectional Dijkstra runs two shortest-path searches at once: forward from the source and backward from the destination, stopping when the best known connection is guaranteed.\n\nWhat you’re seeing in the animation:\n• Two expanding priority queues (frontiers) instead of one\n• A shrinking “gap” where the searches meet\n• Early termination that often cuts work dramatically on large road networks\n\n✅ Takeaway: fewer visited nodes, same optimal result—exactly what you want for shortest path at scale.\n\nQuestion: In your experience building apps, would you trade extra preprocessing (like contraction hierarchies) for even more speed, or keep it simple with Bidirectional Dijkstra first?\n\nGet the code + experiments: https://kreggscode.com and try apps/tools here: https://kreggscode.com/apps/\nFollow @kreggscode for more algorithm visuals.",
+  "fb_caption": "Graph search, but smarter: Bidirectional Dijkstra runs two Dijkstra searches (from start and goal) that meet in the middle to speed up shortest paths on big maps. Want to build/visualize it yourself? https://kreggscode.com — apps & experiments: https://kreggscode.com/apps/",
+  "yt_description": "Bidirectional Dijkstra: How Modern Route Planners Scale — Inside high-scale navigation engines: Bidirectional Dijkstra visualised ⚡\n\nIn this Short, we visualize the bidirectional approach to computing the shortest path at scale:\n• Forward search from the start\n• Backward search from the goal\n• Priority-queue frontiers expand until they meet\n• Early termination reduces visited nodes while preserving correctness\n\nPerfect for: bidirectional dijkstra algorithm, shortest path at scale, route planning engine, software engineering.\n\nOfficial links:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #dijkstra #pathfinding #algorithms #kreggscode",
+  "threads_caption": "Bidirectional Dijkstra cuts route planning work by searching from both ends—then stopping early when the optimal meet is guaranteed ⚡\nTry it: https://kreggscode.com (apps: https://kreggscode.com/apps/)",
+  "algo": "Bidirectional Dijkstra",
+  "palette": "Hotrod",
+  "city": "Singapore (Downtown Core)",
+  "lat": 1.284,
+  "lng": 103.855,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionala",
-    "#bidirectionalastar",
-    "#pathfindingalgorithms",
-    "#autonomousvehiclerouting"
+    "#bidirectionaldijkstra",
+    "#algorithms",
+    "#coding",
+    "#artificialintelligence"
   ]
 }
