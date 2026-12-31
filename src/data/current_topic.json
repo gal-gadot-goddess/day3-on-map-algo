@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional BFS in Lisbon: Meeting in the Middle ⚡",
-  "description": "Watch how Bidirectional BFS finds a route in Lisbon by launching two BFS searches—one from start, one from goal—until they meet. This meeting in the middle can dramatically shrink the explored graph and speed up pathfinding.",
-  "ig_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — how two simultaneous searches doubles speed ⚡\n\nImagine navigating Lisbon’s steep streets in Alfama: instead of expanding outward from only the start, we run BFS from both ends.\n\n🧠 The mechanics (what your code does):\n1) Create two frontiers/queues: forward(start) and backward(goal).\n2) Expand level-by-level from each side.\n3) Stop the moment a node appears in both visited sets → that meeting node stitches the path.\n4) Reconstruct the full route using parent pointers from both searches.\n\n✅ Why it’s faster:\nIf the branching factor is b and the shortest path length is d, normal BFS explores ~b^d. Bidirectional BFS explores roughly 2·b^(d/2), which is a massive reduction in the search space.\n\n📌 Takeaway: When the graph is unweighted (or edges cost the same), Bidirectional BFS is a practical graph optimization—especially for shortest-path routing.\n\n🤔 Debate question: When would Bidirectional BFS *not* be the best choice for interview problems—directed graphs, uneven edge costs, or memory limits?\n\nGet deeper explanations + implementations:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\n\nFollow the journey: @kreggscode",
-  "fb_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡\n\nInstead of searching from start only, we run BFS from both the start and the goal until the frontiers meet. This can drastically reduce the number of explored nodes and speed up shortest-path discovery.\n\nExplore more coding interview prep at https://kreggscode.com and try apps/visualizations at https://kreggscode.com/apps/.",
-  "yt_description": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half ⚡\n\nIn this Lisbon (Alfama) visualization, you’ll see Bidirectional BFS run two level-order searches at the same time—start→outward and goal→outward—then stop the moment the searches meet. That “meeting in the middle” reduces graph exploration from ~b^d to about 2·b^(d/2) for shortest paths in unweighted graphs.\n\nSearch keywords: bidirectional bfs explained, meeting in the middle, graph optimization, coding interview prep.\n\nTry interactive learning: https://kreggscode.com\nApps & practice: https://kreggscode.com/apps/\nInstagram: https://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalBFS #GraphSearch #CodingInterviewPrep #kreggscode",
-  "threads_caption": "Bidirectional BFS = run BFS from start AND goal until they meet. Same shortest-path guarantee, way fewer explored nodes → faster routing on unweighted graphs. Try it: https://kreggscode.com",
-  "algo": "Bidirectional BFS",
+  "title": "Bidirectional A* in Singapore: Routing in ⚡ Milliseconds",
+  "description": "Watch Bidirectional A* race from start and goal at the same time on a real-map road grid, meeting in the middle to cut search work. This is the same idea behind fast autonomous vehicle routing: converge quickly, then stitch the best path.",
+  "ig_caption": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm — how autonomous vehicles and routing AI calculate optimal routes in milliseconds ⚡\n\nHere’s the magic: Bidirectional A* runs two A* searches simultaneously—one forward from the start and one backward from the goal—using consistent heuristics. Instead of exploring a huge region from one side, the frontiers expand until they intersect, then we combine the partial routes into the optimal path.\n\nWhy it’s faster on real maps:\n• Two smaller searches replace one giant search\n• The meeting point reduces expansions while still preserving optimality (with proper heuristic consistency)\n• Perfect for “find the best route NOW” scenarios like GPS re-routing\n\nTakeaway: Bidirectional A* is a “meet-in-the-middle” upgrade to classic A*, letting routing AI converge faster under time pressure.\n\nDebate question: Should autonomous routing prioritize absolute optimality, or near-optimal routes that arrive even faster?\n\nTry the interactive visualizations at https://kreggscode.com and build/deploy with apps here: https://kreggscode.com/apps/\n\nFollow for more algorithm reels on @kreggscode.",
+  "fb_caption": "Bidirectional A* is a graph search strategy that runs A* from both the start and the goal at the same time, meeting in the middle to reduce explored nodes—great for fast pathfinding on real maps. See more at https://kreggscode.com and explore related tools at https://kreggscode.com/apps/ (follow @kreggscode).",
+  "yt_description": "Bidirectional A* on Real Maps: The Ultimate Pathfinding Algorithm — how autonomous vehicle routing AI calculate optimal routes in milliseconds ⚡\n\nIn this Short, we visualize Bidirectional A* on a real-map style road grid (start + goal search frontiers expand until they meet). You’ll see how bidirectional search reduces expansions versus classic A*, then stitches the optimal path.\n\nSearch terms: bidirectional a star, autonomous vehicle routing, pathfinding algorithms, how gps works.\n\nOfficial links:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #Pathfinding #AStar #BidirectionalAStar #AutonomousVehicles #GPS",
+  "threads_caption": "Bidirectional A*: two A* searches—start + goal—until they meet. Faster routing by shrinking the search space, not by “guessing.” Try it: https://kreggscode.com (apps: https://kregggscode.com/apps/)—what would you optimize: speed or absolute optimality?",
+  "algo": "Bidirectional A*",
   "palette": "Cyberpunk",
-  "city": "Lisbon (Alfama)",
-  "lat": 38.7132,
-  "lng": -9.1339,
+  "city": "Singapore (Marina Bay)",
+  "lat": 1.2834,
+  "lng": 103.8607,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionalbfs",
-    "#algorithms",
-    "#coding",
-    "#artificialintelligence"
+    "#bidirectionala",
+    "#bidirectionalastar",
+    "#pathfindingalgorithms",
+    "#autonomousvehiclerouting"
   ]
 }

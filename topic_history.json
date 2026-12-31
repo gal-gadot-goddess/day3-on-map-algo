@@ -399,5 +399,6 @@
   "London (Soho)-Bidirectional BFS",
   "San Francisco (SOMA)-Greedy Best-First",
   "Chicago (Loop)-Bidirectional Dijkstra",
-  "Lisbon (Alfama)-Bidirectional BFS"
+  "Lisbon (Alfama)-Bidirectional BFS",
+  "Singapore (Marina Bay)-Bidirectional A*"
 ]
