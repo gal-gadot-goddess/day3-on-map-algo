@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional Dijkstra in Singapore: Route-Scale ⚡",
-  "description": "Watch Bidirectional Dijkstra slice the search space by running two Dijkstra frontiers—one from start, one from goal—until they meet. This visualization shows why route planning engines can scale faster on dense city graphs without sacrificing shortest-path correctness.",
-  "ig_caption": "Bidirectional Dijkstra: How Modern Route Planners Scale — Inside high-scale navigation engines: visualised ⚡\n\nEver wonder why the “fastest route” isn’t found by brute-force expanding every street? Bidirectional Dijkstra runs two shortest-path searches at once: forward from the source and backward from the destination, stopping when the best known connection is guaranteed.\n\nWhat you’re seeing in the animation:\n• Two expanding priority queues (frontiers) instead of one\n• A shrinking “gap” where the searches meet\n• Early termination that often cuts work dramatically on large road networks\n\n✅ Takeaway: fewer visited nodes, same optimal result—exactly what you want for shortest path at scale.\n\nQuestion: In your experience building apps, would you trade extra preprocessing (like contraction hierarchies) for even more speed, or keep it simple with Bidirectional Dijkstra first?\n\nGet the code + experiments: https://kreggscode.com and try apps/tools here: https://kreggscode.com/apps/\nFollow @kreggscode for more algorithm visuals.",
-  "fb_caption": "Graph search, but smarter: Bidirectional Dijkstra runs two Dijkstra searches (from start and goal) that meet in the middle to speed up shortest paths on big maps. Want to build/visualize it yourself? https://kreggscode.com — apps & experiments: https://kreggscode.com/apps/",
-  "yt_description": "Bidirectional Dijkstra: How Modern Route Planners Scale — Inside high-scale navigation engines: Bidirectional Dijkstra visualised ⚡\n\nIn this Short, we visualize the bidirectional approach to computing the shortest path at scale:\n• Forward search from the start\n• Backward search from the goal\n• Priority-queue frontiers expand until they meet\n• Early termination reduces visited nodes while preserving correctness\n\nPerfect for: bidirectional dijkstra algorithm, shortest path at scale, route planning engine, software engineering.\n\nOfficial links:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #dijkstra #pathfinding #algorithms #kreggscode",
-  "threads_caption": "Bidirectional Dijkstra cuts route planning work by searching from both ends—then stopping early when the optimal meet is guaranteed ⚡\nTry it: https://kreggscode.com (apps: https://kreggscode.com/apps/)",
-  "algo": "Bidirectional Dijkstra",
-  "palette": "Hotrod",
-  "city": "Singapore (Downtown Core)",
-  "lat": 1.284,
-  "lng": 103.855,
+  "title": "DFS on Amsterdam: Real Streets Routing ⚡",
+  "description": "Watch DFS explore Amsterdam’s Jordaan street-intersection graph step-by-step, diving deep before it backtracks. You’ll see why DFS can be fast to reach a goal (or get lost) depending on neighbor order.",
+  "ig_caption": "Depth First Search (DFS) Traversal on Real Street Maps — what happens when DFS dives down the first street it finds ⚡\n\nIn this visualization, each intersection is a node and each road segment is an edge. DFS uses a stack-like exploration: pick a start node, go as deep as possible, then backtrack when no unvisited neighbors remain.\n\nDeep breakdown (why your path looks “weird”):\n• DFS traversal order depends on neighbor ordering (the first choice changes everything)\n• It’s a graph traversal method—not automatically the shortest path\n• For unweighted maps, DFS can reach a target while skipping better routes (unlike BFS)\n\nTakeaway: DFS is great for reaching nodes quickly and exploring connected components, but for shortest routes you typically want BFS or Dijkstra/A*.\n\nDebate question: If DFS finds the goal, should we still care whether it was the *fastest* route? 🤔\n\nTry it on kreggscode: https://kreggscode.com and build/visualize algorithms at https://kreggscode.com/apps/\n\nFollow @kreggscode for more graph theory explained with real-world visuals.",
+  "fb_caption": "Depth First Search (DFS) Traversal on Real Street Maps: each street intersection is a node, roads are edges, and DFS “dives deep” then backtracks. Learn the graph traversal mechanics and play with visualizations here: https://kreggscode.com (and start exploring apps at https://kreggscode.com/apps/).",
+  "yt_description": "Depth First Search (DFS) Traversal on Real Street Maps — what happens when DFS explores real city street intersections? ⚡\n\nIn this Short, we visualize DFS on a real-world style street graph (intersections = nodes, roads = edges). You’ll see how DFS differs from BFS: it goes deep first, and the neighbor order changes the traversal path.\n\nKeywords: dfs algorithm explained, depth first search visualised, graph traversal, leetcode graph theory.\n\nExplore more: https://kreggscode.com\nTry visual apps: https://kreggscode.com/apps/\nFollow on IG: https://www.instagram.com/kreggscode/\n\n#Shorts #DFS #GraphTraversal #Algorithms #kreggscode",
+  "threads_caption": "DFS on real street maps is a “go deep first” traversal—neighbor order changes everything. What would you pick for shortest routing: DFS, BFS, or A*? Try it at https://kreggscode.com",
+  "algo": "DFS",
+  "palette": "Fire & Ice",
+  "city": "Amsterdam (Jordaan)",
+  "lat": 52.3728,
+  "lng": 4.8857,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionaldijkstra",
-    "#algorithms",
-    "#coding",
-    "#artificialintelligence"
+    "#dfs",
+    "#graphtraversal",
+    "#leetcode",
+    "#shorts"
   ]
 }

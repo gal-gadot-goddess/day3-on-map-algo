@@ -401,5 +401,6 @@
   "Chicago (Loop)-Bidirectional Dijkstra",
   "Lisbon (Alfama)-Bidirectional BFS",
   "Singapore (Marina Bay)-Bidirectional A*",
-  "Singapore (Downtown Core)-Bidirectional Dijkstra"
+  "Singapore (Downtown Core)-Bidirectional Dijkstra",
+  "Amsterdam (Jordaan)-DFS"
 ]
