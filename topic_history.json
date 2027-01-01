@@ -402,5 +402,6 @@
   "Lisbon (Alfama)-Bidirectional BFS",
   "Singapore (Marina Bay)-Bidirectional A*",
   "Singapore (Downtown Core)-Bidirectional Dijkstra",
-  "Amsterdam (Jordaan)-DFS"
+  "Amsterdam (Jordaan)-DFS",
+  "Lisbon (Alfama)-Greedy Best-First"
 ]

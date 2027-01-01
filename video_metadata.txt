@@ -1,17 +1,11 @@
-Here's a detailed, educational, and technical Instagram caption for your coding visualization video:
+Here's a detailed, educational, and technical Instagram caption for your coding visualization video, incorporating all your details:
 
 ---
 
-**Real Map Implementation of DFS 🗺️**
+**Real Map Implementation of Greedy Best-First**
 
-Ever wondered how algorithms navigate the labyrinthine streets of a city? Today, we're visualizing Depth-First Search (DFS) in action, using the picturesque Jordaan district of Amsterdam as our playground! 🇳🇱
+Ever wondered how navigation apps decide the quickest way? This visualization showcases the **Greedy Best-First** search algorithm in action on the winding streets of Lisbon's Alfama district! 🗺️ At its core, Greedy Best-First prioritizes exploring neighbors that appear to be closest to the target, using a **priority queue**. Unlike Breadth-First Search (BFS) which explores layer by layer, or Depth-First Search (DFS) which goes deep, Greedy Best-First employs a heuristic function (in this case, the estimated distance to the goal) to guide its search. It greedily selects the node with the lowest heuristic value from its open set, aiming to reach the destination as swiftly as possible. However, this 'shortcut' approach means it can sometimes be lured into suboptimal paths, as it doesn't consider the *cost* of the path taken so far.
 
-**Understanding Depth-First Search (DFS):**
-DFS is a graph traversal algorithm that explores as far as possible along each branch before backtracking. Think of it like a relentless explorer who dives deep down one street, then another, and another, until they hit a dead end. Only then do they turn back and try a different unexplored path. DFS prioritizes exploring one neighbor exhaustively before moving to the next. Crucially, it typically uses a **stack** (either explicitly or implicitly via recursion) to keep track of the nodes and paths it needs to revisit. Unlike Breadth-First Search (BFS) which uses a queue for level-by-level exploration, or algorithms that use priority queues for weighted edges, DFS's deterministic depth-first approach makes it efficient for finding *a* path, though not necessarily the shortest one.
+In this **Real Map Implementation**, we've transformed the intricate urban landscape of Alfama into a **Graph Theory** representation. Each intersection is a **node**, and the streets connecting them are **edges**. The visualization clearly depicts this: the red and green lines represent **visited edges** as the algorithm explores the graph, meticulously checking potential routes. The bright yellow line, on the other hand, is the **computed path** that Greedy Best-First ultimately identified. It's fascinating to consider the complexities of real-world road networks versus explicit grids. Real roads often have one-way streets, varying speed limits, and unpredictable congestion – factors that add significant layers of complexity to pathfinding beyond simple geometric distance. This algorithm offers a glimpse into how we can abstract these real-world challenges into computational problems.
 
-**Amsterdam's Jordaan as a Graph:**
-We've transformed the intricate network of streets in Amsterdam's Jordaan into a graph! Here, each **intersection** is a **node**, and each **street segment connecting two intersections** is an **edge**. In our visualization, the **red and green lines** represent the "visited edges" – the paths DFS is actively exploring and then backtracking from. The **yellow line** illustrates the **computed path** that DFS has successfully navigated from our starting point to our target destination. Notice how the complexity on real-world road networks can differ from simple grids. Real cities have varying street lengths, one-way systems, and unexpected dead ends, all of which add layers of complexity that DFS must gracefully handle through its backtracking mechanism. While DFS can be fast for finding *any* path, its effectiveness in a real-world city graph is dependent on the connectivity and structure of the road network.
-
-#realmapimplementation #dfs #coding #graphtheory #algoritm #amsterdam #jordaan #computerscience #dataviz #programming #tech
-
----
+#realmapimplementation #greedybestfirst #coding #algos #graphtheory #pathfinding #lisbon #alfama #computer science #datascience #codingvisualization #tech #education #programming #algorithms #artificialintelligence
