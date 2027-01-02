@@ -1,20 +1,20 @@
 {
-  "title": "Bidirectional Dijkstra in Tokyo: Scale Routing ⚡",
-  "description": "Watch Bidirectional Dijkstra expand two frontiers—one from start and one from goal—until they meet. This visualization shows how modern route planners reduce explored nodes while still guaranteeing the shortest path.",
-  "ig_caption": "Bidirectional Dijkstra: How Modern Route Planners Scale — Inside high-scale navigation engines, bidirectional search cuts work fast ⚡\n\nIn this Tokyo (Shinjuku) map visualization, we run two Dijkstra searches at once:\n• Forward frontier grows from the start node\n• Backward frontier grows from the goal node\n• The moment the frontiers meet, we stitch the path\n\nWhy it scales: you don’t explore the entire graph—only the “useful” region. That typically slashes the number of popped nodes compared to a single-source Dijkstra, while preserving the shortest path guarantee.\n\nTakeaway: bidirectional Dijkstra is a practical example of “meet-in-the-middle” graph search for shortest paths at scale.\n\nDebate question: Should route planners always use bidirectional search, or do heuristics (A*/ALT) win in real-world traffic graphs?\n\nLearn more + code at https://kreggscode.com and explore apps at https://kreggscode.com/apps/ (follow @kreggscode for the builds).",
-  "fb_caption": "Bidirectional Dijkstra speeds up shortest-path route planning by running two Dijkstra searches—forward from the start and backward from the goal—until they meet. Want the visual + code? https://kreggscode.com • https://kreggscode.com/apps/ • Follow @kreggscode",
-  "yt_description": "Bidirectional Dijkstra: How Modern Route Planners Scale — Inside high-scale navigation engines, bidirectional search is visualized ⚡\n\nIn this Shorts demo from Tokyo (Shinjuku), we run Bidirectional Dijkstra to compute the shortest path by expanding two frontiers (start→goal and goal→start) until they connect. You’ll see how this reduces explored nodes vs single-source Dijkstra while keeping shortest-path correctness.\n\n🚀 Try the builds: https://kreggscode.com\n🧩 Apps & experiments: https://kreggscode.com/apps/\n📸 Follow: https://www.instagram.com/kreggscode/\n\n#Shorts #bidirectionaldijkstra #shortestpath #pathfinding #softwareengineering #routing",
-  "threads_caption": "Bidirectional Dijkstra visualized in Tokyo: two frontiers, fewer explored nodes, same shortest-path guarantee ⚡\n\nFollow @kreggscode + get the code: https://kreggscode.com",
-  "algo": "Bidirectional Dijkstra",
-  "palette": "Cyberpunk",
-  "city": "Tokyo (Shinjuku)",
-  "lat": 35.6895,
-  "lng": 139.6917,
+  "title": "Bidirectional BFS in SF: Meeting in the Middle ⚡",
+  "description": "Two BFS frontiers start from the start and goal at the same time, and the moment they meet, you’ve found the shortest path. Watch how “meeting in the middle” slashes the explored nodes compared to plain BFS.",
+  "ig_caption": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — how launching two simultaneous searches doubles speed ⚡\n\nImagine routing across SoMa: instead of expanding outward from only one point, we run BFS from BOTH ends (start→goal and goal→start) at the same time.\n\nWhat the visualization shows:\n• Frontier A expands level-by-level from the start\n• Frontier B expands level-by-level from the goal\n• The first overlap (meeting node) ends the search early\n\nDeep technical breakdown (the “why it’s faster”):\nIn an unweighted graph, plain BFS explores nodes at increasing distance until it reaches the goal. Bidirectional BFS reduces work because each side only needs to search about half the depth (roughly d/2 vs d). That can shrink the explored region dramatically—often described as cutting the search space from exponential-in-d down to exponential-in-d/2.\n\nTakeaway: If edges are unweighted and you have a clear start + target, Bidirectional BFS is one of the cleanest graph optimizations for shortest path.\n\nDebate question: When is Bidirectional BFS *not* worth it—when bidirectional overhead beats the saved expansions?\n\nLearn more: https://kreggscode.com\nCode/app walkthroughs: https://kreggscode.com/apps/\nFollow: @kreggscode",
+  "fb_caption": "Bidirectional BFS explained with a real-city style map: run two BFS searches at the same time—one from the start, one from the goal—and stop when the frontiers meet. This “meeting in the middle” can drastically cut the number of visited nodes and speed up shortest-path discovery.\n\nExplore more at https://kreggscode.com and check the apps at https://kreggscode.com/apps/.",
+  "yt_description": "Bidirectional BFS: Why Meeting in the Middle Cuts Search Space in Half — How launching two simultaneous searches doubles graph traversal speed ⚡\n\nIn this Short, we visualize shortest-path routing using Bidirectional BFS: two BFS frontiers expand level-by-level from start and goal until they meet, dramatically reducing explored nodes.\n\n✅ Keywords: bidirectional bfs explained, meeting in the middle, graph optimization, coding interview prep, shortest path.\n\nLinks:\nhttps://kreggscode.com\nhttps://kreggscode.com/apps/\nhttps://www.instagram.com/kreggscode/\n\n#Shorts #BidirectionalBFS #GraphAlgorithms #CodingInterviewPrep #kreggscode",
+  "threads_caption": "Bidirectional BFS = two searches at once. Meet in the middle → explore way fewer nodes → faster shortest paths ⚡\n\nTry it with our visual tools: https://kreggscode.com",
+  "algo": "Bidirectional BFS",
+  "palette": "Hotrod",
+  "city": "San Francisco (SoMa)",
+  "lat": 37.7786,
+  "lng": -122.3969,
   "hashtags": [
     "#kreggscode",
-    "#bidirectionaldijkstra",
-    "#algorithms",
-    "#coding",
-    "#artificialintelligence"
+    "#bidirectionalbfs",
+    "#graphalgorithms",
+    "#codinginterviewprep",
+    "#shortestpath"
   ]
 }

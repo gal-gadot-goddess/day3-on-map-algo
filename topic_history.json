@@ -404,5 +404,6 @@
   "Singapore (Downtown Core)-Bidirectional Dijkstra",
   "Amsterdam (Jordaan)-DFS",
   "Lisbon (Alfama)-Greedy Best-First",
-  "Tokyo (Shinjuku)-Bidirectional Dijkstra"
+  "Tokyo (Shinjuku)-Bidirectional Dijkstra",
+  "San Francisco (SoMa)-Bidirectional BFS"
 ]
