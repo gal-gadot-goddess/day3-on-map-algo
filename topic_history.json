@@ -405,5 +405,6 @@
   "Amsterdam (Jordaan)-DFS",
   "Lisbon (Alfama)-Greedy Best-First",
   "Tokyo (Shinjuku)-Bidirectional Dijkstra",
-  "San Francisco (SoMa)-Bidirectional BFS"
+  "San Francisco (SoMa)-Bidirectional BFS",
+  "San Francisco (SoMa)-Bidirectional A*"
 ]
